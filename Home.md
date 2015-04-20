@@ -5,4 +5,4 @@ JAFFA is a multi-step pipeline that takes either raw RNA-Seq reads, or pre-assem
   * Get details about the [output](OutputDescription) of JAFFA
   * Our paper preprint can be found on [bioRXiv](http://biorxiv.org/content/early/2015/01/23/013698)
 
-Please feel free to email us with comments and feedback or post them on the google group [google group](http://groups.google.com/group/jaffa-project) . This is a very new version of the software and we looking forward to ironing out bugs etc. with our pilot users. If you find that everything goes smoothly, we'd also like to know that!
+Please feel free to email us with comments and feedback or post them on the google group [google group](http://groups.google.com/group/jaffa-project). We are always happy to get feedback about our software, whether it's good or bad.
