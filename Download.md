@@ -20,7 +20,7 @@ Simulations from our paper:
   * BEERS (no fusions) - [BEERS\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/BEERS_1.fastq.gz) [BEERS\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/BEERS_2.fastq.gz)
   * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_1.fastq.gz) [MiSeqSim\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_2.fastq.gz)
 
-# Older version of the code #
+# Older versions of the code #
 
 [JAFFA\_1.05.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_1.05.tar.gz) - Fusion gene names are now ordered by fusion gene orientation (previously gene names were listed alphabetically)
 
