@@ -9,11 +9,11 @@ You will also need one of these supporting reference files:
   * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE20.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_HG38_GENCODE20.tar.gz) - Files for hg38, or
   * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_MM10_GENCODEVM4.tar.gz) - Files for mouse (mm10)
 
-Please see [FAQandTroubleshooting](FAQandTroubleshooting.md) for instructions on running JAFFA with either the hg38 or mm10 reference.
+Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on running JAFFA with either the hg38 or mm10 reference.
 
 # Datasets #
 
-[Demo data](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/Demo_Data.tar.gz) - See [Example](Example.md) for running the demo
+[Demo data](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/Demo_Data.tar.gz) - See [Example](Example) for running the demo
 
 
 Simulations from our paper:
