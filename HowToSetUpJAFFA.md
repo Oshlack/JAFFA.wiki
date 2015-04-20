@@ -3,7 +3,7 @@ In this wiki we describe how to install JAFFA and give some basic instructions t
 
 # Installing #
 
-  1. [Download](Download.md) the JAFFA tar ball and reference file.
+  1. [Download](Download) the JAFFA tar ball and reference file.
   1. unzip and untar both files in the same place:
 ```
 tar -zxvf <filename> 
