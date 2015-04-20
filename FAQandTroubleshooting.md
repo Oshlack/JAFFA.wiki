@@ -1,4 +1,4 @@
-__# FAQ #
+# FAQ #
 
 ## How can I use a genome other than hg19? ##
 
