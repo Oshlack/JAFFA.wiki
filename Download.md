@@ -1,6 +1,6 @@
 # Current JAFFA code #
 
-[JAFFA\_1.06.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.06/JAFFA_1.06.tar.gz) - This version fixes a bug from 1.05, where recurrent fusions in the Mitelman database weren't being flagged correctly
+[JAFFA\_1.06.tar.gz](https://github.com/Oshlack/JAFFA/archive/version-1.06.tar.gz) - This version fixes a bug from 1.05, where recurrent fusions in the Mitelman database weren't being flagged correctly
 
 # Reference files #
 
