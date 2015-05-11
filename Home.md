@@ -3,6 +3,6 @@ JAFFA is a multi-step pipeline that takes either raw RNA-Seq reads, or pre-assem
   * Check out [HowToSetUpJAFFA](HowToSetUpJAFFA) for installation and basic running instructions.
   * See our full [example](Example)
   * Get details about the [output](OutputDescription) of JAFFA
-  * [Our paper - JAFFA: High sensitivity transcriptome-focused fusion gene detection],(http://genomemedicine.com/content/7/1/43/abstract) just came out at Genome Medicine! (May 11th 2015)
+  * [Our paper - JAFFA: High sensitivity transcriptome-focused fusion gene detection](http://genomemedicine.com/content/7/1/43/abstract), just came out at Genome Medicine! (May 11th 2015)
 
 Please feel free to email us with comments and feedback or post them on the google group [google group](http://groups.google.com/group/jaffa-project). We are always happy to get feedback about our software, whether it's good or bad.
