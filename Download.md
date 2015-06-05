@@ -18,7 +18,7 @@ Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on ru
 
 Simulations from our paper:
   * BEERS (no fusions) - [BEERS\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/BEERS_1.fastq.gz) [BEERS\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/BEERS_2.fastq.gz)
-  * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_1.fastq.gz) [MiSeqSim\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_2.fastq.gz)
+  * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_1.fastq.gz) [MiSeqSim\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_2.fastq.gz) [MiSeqSim\_truth.tar.gz] (https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_truth.tar.gz)
 
 # Older versions of the code #
 
