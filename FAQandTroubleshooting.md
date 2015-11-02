@@ -2,7 +2,7 @@
 
 ## How can I use a genome other than hg19? ##
 
-Download the relevant reference files from [Download](Download) if you are using hg19, hg38 or mm10, otherwise follow the instructions below to generate you own reference files. Then follow the installation instruction as you would for hg19. You can then either:
+Download the relevant reference files from [Download](Download) if you are using hg19, hg38 or mm10, otherwise follow the instructions below to generate you own reference files. Then follow the installation instructions as you would for hg19. You can then either:
   * Edit the `genome` and `annotation` fields in JAFFA\_stages.groovy, or
   * Provide the same details during run time with the bpipe options `-p genome=<genome> -p annotation=genCode<version>`
 Here is an example for mouse:
