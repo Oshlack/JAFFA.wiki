@@ -2,7 +2,7 @@
 
 ## How can I use a genome other than hg19? ##
 
-Download the relevant reference files from [Download](Download), then follow the installation instruction as you would for hg19. You can then either:
+Download the relevant reference files from [Download](Download) if you are using hg19, hg38 or mm10, otherwise follow the instructions below to generate you own reference files. Then follow the installation instruction as you would for hg19. You can then either:
   * Edit the `genome` and `annotation` fields in JAFFA\_stages.groovy, or
   * Provide the same details during run time with the bpipe options `-p genome=<genome> -p annotation=genCode<version>`
 Here is an example for mouse:
@@ -10,7 +10,11 @@ Here is an example for mouse:
 bpipe run -p genome=mm10 -p annotation=genCodeVM4 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
 ```
 
-If you have a favourite genome that is currently not supported write us an email and we'll looking into either providing the reference files, or instructions on how to generate them yourself.
+If you have a favourite genome that is currently not supported write us an email and we'll looking into either providing the reference files, or follow the instructions below on how to generate them yourself.
+
+## How can I generate the reference files for a non-supported genome? ##
+
+Instructions coming soon..
 
 
 ## How long will it take to run and how much RAM is needed? ##
