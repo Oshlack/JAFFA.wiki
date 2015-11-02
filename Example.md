@@ -18,7 +18,7 @@ We will start by demonstrating the assembly mode. Type the following on the comm
 ```
 Or, if you only have the demo files in <data dir>, you can just type:
 ```
-<JAFFA dir>/tools/bin/bpipe run <JAFFA dir>/JAFFA.groovy <data dir>/*
+<JAFFA dir>/tools/bin/bpipe run <JAFFA dir>/JAFFA_assembly.groovy <data dir>/*
 ```
 
 Bpipe will giving you information about each stage in the pipeline as it run it. Let go through these in some detail.
