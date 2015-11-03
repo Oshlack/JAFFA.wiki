@@ -14,7 +14,7 @@ If you have a favourite genome that is currently not supported write us an email
 
 ## How can I generate the reference files for a non-supported genome? ##
 
-If you want to search for fusions using a genome other than hg19, hg38 or mm10 follow the instructions below. You'll need to have bed tools installed. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in root directory of JAFFA.
+If you want to search for fusions using a genome other than hg19, hg38 or mm10 follow the instructions below. This will only work for genomes supported by UCSC and requires you to have bedtools installed. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in the root directory of JAFFA.
 
 1. **Download the genome** from UCSC if you don't already have it. JAFFA expects the UCSC version of the genome, in a single fasta file. So if you downloaded one file for each chromosome, you'll need to unzip and untar then combine all the chromosomal fasta files together. e.g. cat chr*.fa > hg19.fa. 
 
