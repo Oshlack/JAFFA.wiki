@@ -29,22 +29,22 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
     ```
 
 4. **Fix the sequence fasta file**. Unfortunately the spaces in the sequence IDs cause some problems for JAFFA, so we need to replace these with a double underscore. We also want the fasta file formatted with the sequence on a single line. Not that the correctly formatted file has the extension .fa rather than .fasta.
-```
+    ```
     <JAFF directory>/tools/bin/reformat fastawrap=0 in=hg19_genCode.fasta out=stdout.fa | sed 's/ /__/g' > hg19_genCode.fa
-```
+    ```
 
 5. **Build references for bowtie2**. Index the gene sequences and masked genome files for bowtie2
-````
+    ```
     bowtie2-build hg19_genCode19.fa hg19_genCode19
     bowtie2-build Masked_hg38.fa Masked_hg38
-````
+    ```
 
 6. **Add a file of known fusions**. For human the fusions found in your dataset will be compared against this list. It not really relevant for other genome, but the file is expected by JAFFA to run correctly. You could either copy the known_fusions.txt file from one of the provided reference datasets. Or create an empty file with `touch known_fusions.txt`
 
 You are now ready to go. Remember to specify the genome and annotation to JAFFA. e.g.
-```
+    ```
     bpipe run -p genome=hg19 -p annotation=genCode19 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
-```
+    ```
 
 ## How long will it take to run and how much RAM is needed? ##
 
