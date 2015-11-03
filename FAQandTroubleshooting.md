@@ -14,7 +14,14 @@ If you have a favourite genome that is currently not supported write us an email
 
 ## How can I generate the reference files for a non-supported genome? ##
 
-Instructions coming soon..
+If you want to search for fusions using a genome other than hg19, hg38 or mm10 follow the instructions below. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in root directory of JAFFA.
+
+1. **Download the genome** from UCSC if you don't already have it. JAFFA expects the UCSC version of the genome, in a single fasta file. So if you downloaded one file for each chromosome, you'll need to unzip and untar then combine all the chromosomal fasta files together. e.g. cat chr*.fa > hg19.fa. 
+
+2. **Download the cDNA sequences** from the [UCSC table browser](https://genome.ucsc.edu/cgi-bin/hgTables?hgsid=450101363_BlPg2nJ32oYpoIYI2YqE3eCEBw32&clade=mammal&org=Human&db=hg19&hgta_group=genes&hgta_track=wgEncodeGencodeV19&hgta_table=0&hgta_regionType=genome&position=chr21%3A33%2C031%2C597-33%2C041%2C570&hgta_outputType=primaryTable&hgta_outFileName=hg38_genCode22.tab). Select the genome and annoation of interest. You will need to download the genes in three different output formats:
+   - `all fields from a selected field`. Call this file <genome>_<annotation>.tab (e.g. hg19_genCode19.tab)
+   - `sequence`. Call this file <genome>_<annotation>.fasta (e.g. hg19_genCode19.fasta)
+   - `BED`. Call this file <genome>_<annotation>.bed (e.g. hg19_genCode19.bed)
 
 
 ## How long will it take to run and how much RAM is needed? ##
