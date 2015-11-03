@@ -14,7 +14,7 @@ If you have a favourite genome that is currently not supported write us an email
 
 ## How can I generate the reference files for a non-supported genome? ##
 
-If you want to search for fusions using a genome other than hg19, hg38 or mm10 follow the instructions below. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in root directory of JAFFA.
+If you want to search for fusions using a genome other than hg19, hg38 or mm10 follow the instructions below. You'll need to have bed tools installed. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in root directory of JAFFA.
 
 1. **Download the genome** from UCSC if you don't already have it. JAFFA expects the UCSC version of the genome, in a single fasta file. So if you downloaded one file for each chromosome, you'll need to unzip and untar then combine all the chromosomal fasta files together. e.g. cat chr*.fa > hg19.fa. 
 
@@ -23,11 +23,14 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
    - `sequence`. Call this file <genome>_<annotation>.fasta (e.g. hg19_genCode19.fasta). Select "genomic" if you are asked for the sequence type and make sure "introns" is not ticked in the retrieval region.
    - `BED`. Call this file <genome>_<annotation>.bed (e.g. hg19_genCode19.bed). You should select one bed record per exon if asked.
 
-4. **Create a gene masked version of the genome**
+3. **Create a gene masked version of the genome** using the bed annotation file and bedtools.
+```
+    bedtools maskfasta -fi hg19.fa -fo Masked_hg19.fa -bed hg19_genCode19.bed
+```
 
-5. **Fix the sequence fasta file**
+4. **Fix the sequence fasta file**
 
-6. **Build references for bowtie2**. Index the gene sequences and masked genome files for bowtie2
+5. **Build references for bowtie2**. Index the gene sequences and masked genome files for bowtie2
 ````
     bowtie2-build hg19_genCode19.fa hg19_genCode19
     bowtie2-build Masked_hg38.fa Masked_hg38
