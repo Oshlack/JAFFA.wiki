@@ -23,16 +23,16 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
    - `sequence`. Call this file <genome>_<annotation>.fasta (e.g. hg19_genCode19.fasta). Select "genomic" if you are asked for the sequence type and make sure "introns" is not ticked in the retrieval region.
    - `BED`. Call this file <genome>_<annotation>.bed (e.g. hg19_genCode19.bed). You should select one bed record per exon if asked.
 
-4. Create a gene masked version of the genome
+4. **Create a gene masked version of the genome**
 
-5. Fix the sequence fasta file
+5. **Fix the sequence fasta file**
 
-6. Build the reference for bowtie2. Index the gene sequences and masked genome files for bowtie2
-   bowtie2-build hg19_genCode19.fa hg19_genCode19
-   bowtie2-build Masked_hg38.fa Masked_hg38
+6. **Build references for bowtie2**. Index the gene sequences and masked genome files for bowtie2
+    bowtie2-build hg19_genCode19.fa hg19_genCode19
+    bowtie2-build Masked_hg38.fa Masked_hg38
    
 You are now ready to go. Remember to specify the genome and annotation to JAFFA. e.g.
-   bpipe run -p genome=hg19 -p annotation=genCode19 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
+    bpipe run -p genome=hg19 -p annotation=genCode19 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
 
 ## How long will it take to run and how much RAM is needed? ##
 
