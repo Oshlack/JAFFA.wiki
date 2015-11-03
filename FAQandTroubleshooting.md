@@ -24,11 +24,11 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
    - `BED`. Call this file `<genome>_<annotation>.bed` (e.g. hg19_genCode19.bed). You should select one bed record per exon if asked.
 
 3. **Create a gene masked version of the genome** using the bed annotation file and bedtools.
-```
+    ```
     bedtools maskfasta -fi hg19.fa -fo Masked_hg19.fa -bed hg19_genCode19.bed
-```
+    ```
 
-4. **Fix the sequence fasta file**. Unfortunately the spaces in the sequence IDs causes some problems for JAFFA, so we need to replace these with a double underscore. We also want the fasta file formatted with the sequence on a single line. Not that the correctly formatted file has the extension .fa rather than .fasta.
+4. **Fix the sequence fasta file**. Unfortunately the spaces in the sequence IDs cause some problems for JAFFA, so we need to replace these with a double underscore. We also want the fasta file formatted with the sequence on a single line. Not that the correctly formatted file has the extension .fa rather than .fasta.
 ```
     <JAFF directory>/tools/bin/reformat fastawrap=0 in=hg19_genCode.fasta out=stdout.fa | sed 's/ /__/g' > hg19_genCode.fa
 ```
