@@ -41,7 +41,7 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
 
 6. **Add a file of known fusions**. For human the fusions found in your dataset will be compared against this list. It not really relevant for other genome, but the file is expected by JAFFA to run correctly. You could either copy the known_fusions.txt file from one of the provided reference datasets. Or create an empty file with `touch known_fusions.txt`
 
-You are now ready to go. Remember to specify the genome and annotation to JAFFA. e.g.
+You are now ready to go. Remember to specify the genome and annotation to JAFFA. JAFFA assumes that you have use consistent file naming like the examples above (e.g. <genome>_<annotation>.<extension> or Masked_<genome>.<extension>).
     ```
     bpipe run -p genome=hg19 -p annotation=genCode19 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
     ```
