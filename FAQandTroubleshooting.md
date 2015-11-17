@@ -30,7 +30,7 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
 
 4. **Fix the sequence fasta file**. Unfortunately the spaces in the sequence IDs cause some problems for JAFFA, so we need to replace these with a double underscore. We also want the fasta file formatted with each sequence on a single line. Note that the correctly formatted file has the extension .fa rather than .fasta.
     ```
-    <JAFF directory>/tools/bin/reformat fastawrap=0 in=hg19_genCode.fasta out=stdout.fa | sed 's/ /__/g' > hg19_genCode.fa
+    <JAFF directory>/tools/bin/reformat fastawrap=0 in=hg19_genCode19.fasta out=stdout.fa | sed 's/ /__/g' > hg19_genCode19.fa
     ```
 
 5. **Build references for bowtie2**. Index the gene sequences and masked genome files for bowtie2
