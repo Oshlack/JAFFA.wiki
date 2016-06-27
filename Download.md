@@ -1,12 +1,12 @@
 # Current JAFFA code #
 
-[JAFFA-version-1.06.tar.gz](https://github.com/Oshlack/JAFFA/archive/version-1.06.tar.gz) - This version fixes a bug from 1.05, where recurrent fusions in the Mitelman database weren't being flagged correctly
+[JAFFA-version-1.07.tar.gz](https://github.com/Oshlack/JAFFA/archive/version-1.06.tar.gz) - This version switches the default reference to hg39 with annotation, genecode version 22.
 
 # Reference files #
 
 You will also need one of these supporting reference files:
-  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_HG19_GENCODE19.tar.gz) - Files for hg19 (JAFFA assumes this reference by default), or
-  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE20.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_HG38_GENCODE20.tar.gz) - Files for hg38, or
+  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_HG38_GENCODE22.tar.gz) - Files for hg38 (JAFFA 1.07 assumes this reference by default), or
+  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_HG19_GENCODE19.tar.gz) - Files for hg19
   * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_MM10_GENCODEVM4.tar.gz) - Files for mouse (mm10)
 
 Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on running JAFFA with either the hg38 or mm10 reference.
@@ -21,6 +21,8 @@ Simulations from our paper:
   * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_1.fastq.gz) [MiSeqSim\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_2.fastq.gz) [MiSeqSim\_truth.tar.gz] (https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_truth.tar.gz)
 
 # Older versions of the code #
+
+[JAFFA-version-1.06.tar.gz](https://github.com/Oshlack/JAFFA/archive/version-1.06.tar.gz) - This version fixes a bug from 1.05, where recurrent fusions in the Mitelman database weren't being flagged correctly
 
 [JAFFA\_1.05.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_1.05.tar.gz) - Fusion gene names are now ordered by fusion gene orientation (previously gene names were listed alphabetically)
 
