@@ -37,5 +37,3 @@ Simulations from our paper:
 [JAFFA\_1.0.tar.gz ](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_1.0.tar.gz) -This version is identical to 0.91. Improvements of 0.9 are that it works out the read length itself and includes a few bug fixes and checks. Thanks to Aliaksei Holik for correcting the bug in the spanning pairs calculation.
 
 [JAFFA\_0.9.tar.gz ](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_0.9.tar.gz)
-
-[JAFFA\_REFERENCE\_FILES\_0.80.tar.gz ](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_0.80.tar.gz) - Files for the GENCODE reference transcriptome version 17
