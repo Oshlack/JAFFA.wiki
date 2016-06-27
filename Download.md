@@ -1,6 +1,6 @@
 # Current JAFFA code #
 
-[JAFFA-version-1.07.tar.gz](https://github.com/Oshlack/JAFFA/archive/version-1.06.tar.gz) - This version switches the default reference to hg39 with annotation, genecode version 22.
+[JAFFA-version-1.07.tar.gz](https://github.com/Oshlack/JAFFA/archive/version-1.07.tar.gz) - This version switches the default reference to hg39 with annotation, genecode version 22.
 
 # Reference files #
 
