@@ -11,9 +11,9 @@ In this wiki we describe how to install JAFFA and give some basic instructions t
   3. Download the human genome version [hg38] (
 http://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.chromFa.tar.gz), from [UCSC] (http://hgdownload.cse.ucsc.edu/downloads.html) if you don't already have it. JAFFA expects a single fasta file. So if you download the files above, you'll need to  unzip and untar then combine all the chromosomal fasta files together. e.g. `cat chr*.fa > hg38.fa`. By default JAFFA will be expecting this file to be in the root of the JAFFA code directory. You can either copy it there, create a symbolic link to it (`ln -s <path_to_hg38> <path_to_JAFFA_directory>`), provide the path to your `hg38.fa` file in the pipeline file `JAFFA_stages.groovy` or pass it when you run the JAFFA command. Note that JAFFA expects the UCSC version of the genome. Other versions (e.g. Ensembl) aren't compatible with JAFFA's reference files. This is also true if you are using hg19 or mm10. 
   4. Before running JAFFA, there are quite a few other programs which must be installed. To make your life easier we have provided a script to automate this using wget. Run it in JAFFA's directory. When it's finished, check that all paths are filled in the file tools.groovy
-```
-./install_linux64.sh
-```
+   ```
+   ./install_linux64.sh
+   ```
   5. If you don't already have it, you will need to install [R](http://www.r-project.org/). Note that the R package, IRanges, must be installed.
   6. Configure the JAFFA pipeline options for your data. This can be done either by editing the `JAFFA_stages.groovy` file, or by passing the parameters to bpipe when you run JAFFA.
     * _`readLayout`_ - change to "single" if you have single-end reads otherwise paired-end is assumed.
