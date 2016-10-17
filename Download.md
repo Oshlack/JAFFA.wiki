@@ -5,20 +5,20 @@
 # Reference files #
 
 You will also need one of these supporting reference files:
-  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz](https://drive.google.com/file/d/0B1FwZagazjpcd2RDVmtiazVWVk0/view?usp=sharing) - Files for hg38 (JAFFA 1.07 assumes this reference by default), or
+  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcd2RDVmtiazVWVk0) - Files for hg38 (JAFFA 1.07 assumes this reference by default), or
   * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz]
 (https://drive.google.com/open?id=0B1FwZagazjpca0JwZC02Y1ZmeVU) - Files for hg19
-  * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_MM10_GENCODEVM4.tar.gz) - Files for mouse (mm10)
+  * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcSmFGQzZDQ080cVE) - Files for mouse (mm10)
 
 Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on running JAFFA with either the hg38 or mm10 reference.
 
 # Datasets #
 
-[Demo data](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/Demo_Data.tar.gz) - See [Example](Example) for running the demo
+[Demo data](https://drive.google.com/open?id=0B1FwZagazjpcRnV4OFVUZlFIeUk) - See [Example](Example) for running the demo
 
 
 Simulations from our paper:
-  * BEERS (no fusions) - [BEERS\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/BEERS_1.fastq.gz) [BEERS\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/BEERS_2.fastq.gz)
+  * BEERS (no fusions) - [BEERS\_1.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpccG9Pc193bXM1ajg) [BEERS\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcNUpySjBqVERiSlE)
   * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_1.fastq.gz) [MiSeqSim\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_2.fastq.gz) [MiSeqSim\_truth.tar.gz] (https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_truth.tar.gz)
 
 # Older versions of the code #
