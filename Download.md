@@ -5,11 +5,11 @@
 # Reference files #
 
 You will also need one of these supporting reference files:
-  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_HG38_GENCODE22.tar.gz) - Files for hg38 (JAFFA 1.07 assumes this reference by default), or
-  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://googledrive.com/host/0B1FwZagazjpca0JwZC02Y1ZmeVU/JAFFA_REFERENCE_FILES_HG19_GENCODE19.tar.gz)
-
-(https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_HG19_GENCODE19.tar.gz) - Files for hg19
-
+  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz]
+(https://drive.google.com/open?id=0B1FwZagazjpca0JwZC02Y1ZmeVU
+(https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_HG38_GENCODE22.tar.gz) - Files for hg38 (JAFFA 1.07 assumes this reference by default), or
+  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz]
+(https://drive.google.com/open?id=0B1FwZagazjpca0JwZC02Y1ZmeVU) - Files for hg19
   * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_REFERENCE_FILES_MM10_GENCODEVM4.tar.gz) - Files for mouse (mm10)
 
 Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on running JAFFA with either the hg38 or mm10 reference.
