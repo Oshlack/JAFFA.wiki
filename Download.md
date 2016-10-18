@@ -19,22 +19,23 @@ Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on ru
 
 Simulations from our paper:
   * BEERS (no fusions) - [BEERS\_1.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpccG9Pc193bXM1ajg) [BEERS\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcNUpySjBqVERiSlE)
-  * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_1.fastq.gz) [MiSeqSim\_2.fastq.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_2.fastq.gz) [MiSeqSim\_truth.tar.gz] (https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/MiSeqSim_truth.tar.gz)
+  * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcbVVFOXo5TERTRFk) 
+[MiSeqSim\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcTWdQd1VvVlRhYTg) [MiSeqSim\_truth.tar.gz] (https://drive.google.com/open?id=0B1FwZagazjpcMTRoRWdleEFOdWc)
 
 # Older versions of the code #
 
 [JAFFA-version-1.06.tar.gz](https://github.com/Oshlack/JAFFA/archive/version-1.06.tar.gz) - This version fixes a bug from 1.05, where recurrent fusions in the Mitelman database weren't being flagged correctly
 
-[JAFFA\_1.05.tar.gz](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_1.05.tar.gz) - Fusion gene names are now ordered by fusion gene orientation (previously gene names were listed alphabetically)
+[JAFFA\_1.05.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpccldFNVQwb3l2MGs) - Fusion gene names are now ordered by fusion gene orientation (previously gene names were listed alphabetically)
 
-[JAFFA\_1.04.tar.gz ](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_1.04.tar.gz) - This version fixes an issue that caused the direct mode to be slow on some large dataset.
+[JAFFA\_1.04.tar.gz ](https://drive.google.com/open?id=0B1FwZagazjpcdzlIRi1yMmpQeGs) - This version fixes an issue that caused the direct mode to be slow on some large dataset.
 
-[JAFFA\_1.03.tar.gz ](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_1.03.tar.gz) - Major improvements over 1.0 such as:
+[JAFFA\_1.03.tar.gz ](https://drive.google.com/open?id=0B1FwZagazjpcTnNWSnFNWENYWVU) - Major improvements over 1.0 such as:
   * Reads that map to intronic, intergenic, and chrM regions are now first filtered out before running the pipeline. This improves the RAM and time requirements for the assembly and hybrid modes.
   * For the direct mode we now calculate spanning pairs
   * fusions classed as PotentialRegularTranscripts are no longer reported
   * we now threshold on 2 spanning reads for LowConfidence fusions (previously this was 1), to help remove library prep false positives.
 
-[JAFFA\_1.0.tar.gz ](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_1.0.tar.gz) -This version is identical to 0.91. Improvements of 0.9 are that it works out the read length itself and includes a few bug fixes and checks. Thanks to Aliaksei Holik for correcting the bug in the spanning pairs calculation.
+[JAFFA\_1.0.tar.gz ](https://drive.google.com/open?id=0B1FwZagazjpccE42aVpjSGQzSFk) -This version is identical to 0.91. Improvements of 0.9 are that it works out the read length itself and includes a few bug fixes and checks. Thanks to Aliaksei Holik for correcting the bug in the spanning pairs calculation.
 
-[JAFFA\_0.9.tar.gz ](https://googledrive.com/host/0B1FwZagazjpcQU9IaURTVzd6Ym8/JAFFA_0.9.tar.gz)
+[JAFFA\_0.9.tar.gz ](https://drive.google.com/open?id=0B1FwZagazjpcLTFSYWY4THNHdlE)
