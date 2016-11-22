@@ -1,11 +1,11 @@
-# Current JAFFA code #
+# Latest JAFFA release #
 
 [JAFFA-version-1.08.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.08/JAFFA-version-1.08.tar.gz) - This version fixes some broken links in the installation script.
 
 # Reference files #
 
 You will also need one of these supporting reference files:
-  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcd2RDVmtiazVWVk0) - Files for hg38 (JAFFA 1.07 assumes this reference by default), or
+  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcd2RDVmtiazVWVk0) - Files for hg38 (JAFFA 1.07+ assumes this reference by default), or
   * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz]
 (https://drive.google.com/open?id=0B1FwZagazjpca0JwZC02Y1ZmeVU) - Files for hg19
   * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcSmFGQzZDQ080cVE) - Files for mouse (mm10)
