@@ -1,6 +1,6 @@
 # Current JAFFA code #
 
-[JAFFA-version-1.07.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.07/JAFFA-version-1.07.tar.gz) - This version switches the default reference to hg38 with annotation, genecode version 22.
+[JAFFA-version-1.08.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.08/JAFFA-version-1.08.tar.gz) - This version fixes some broken links in the installation script.
 
 # Reference files #
 
@@ -23,6 +23,8 @@ Simulations from our paper:
 [MiSeqSim\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcTWdQd1VvVlRhYTg) [MiSeqSim\_truth.tar.gz] (https://drive.google.com/open?id=0B1FwZagazjpcMTRoRWdleEFOdWc)
 
 # Older versions of the code #
+
+[JAFFA-version-1.07.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.07/JAFFA-version-1.07.tar.gz) - This version switches the default reference to hg38 with annotation, genecode version 22.
 
 [JAFFA-version-1.06.tar.gz](https://github.com/Oshlack/JAFFA/archive/version-1.06.tar.gz) - This version fixes a bug from 1.05, where recurrent fusions in the Mitelman database weren't being flagged correctly
 
