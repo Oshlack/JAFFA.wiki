@@ -1,6 +1,6 @@
 JAFFA will output two files, named jaffa\_results.csv and jaffa\_results.fasta (by default).
 
-# jaffa\_results.cvs #
+# jaffa\_results.csv #
 
 This is an excel readable table that summarises the fusions found. It has the following fields:
   * **sample** - This is the sample name. JAFFA takes the sample names from the input file names.
