@@ -6,8 +6,7 @@
 
 You will also need one of these supporting reference files:
   * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcd2RDVmtiazVWVk0) - Files for hg38 (JAFFA 1.07+ assumes this reference by default), or
-  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz]
-(https://drive.google.com/open?id=0B1FwZagazjpca0JwZC02Y1ZmeVU) - Files for hg19
+  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpca0JwZC02Y1ZmeVU) - Files for hg19
   * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcSmFGQzZDQ080cVE) - Files for mouse (mm10)
 
 Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on running JAFFA with either the hg38 or mm10 reference.
@@ -20,7 +19,7 @@ Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on ru
 Simulations from our paper:
   * BEERS (no fusions) - [BEERS\_1.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpccG9Pc193bXM1ajg) [BEERS\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcNUpySjBqVERiSlE)
   * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcbVVFOXo5TERTRFk) 
-[MiSeqSim\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcTWdQd1VvVlRhYTg) [MiSeqSim\_truth.tar.gz] (https://drive.google.com/open?id=0B1FwZagazjpcMTRoRWdleEFOdWc)
+[MiSeqSim\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcTWdQd1VvVlRhYTg) [MiSeqSim\_truth.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcMTRoRWdleEFOdWc)
 
 # Older versions of the code #
 
