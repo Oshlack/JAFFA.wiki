@@ -1,6 +1,6 @@
 # Latest JAFFA release #
 
-[JAFFA-version-1.08.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.08/JAFFA-version-1.08.tar.gz) - This version fixes some broken links in the installation script.
+[JAFFA-version-1.09.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.09/JAFFA-version-1.09.tar.gz) - This version fixes bugs related to compatibility with the latest R/bioconductor (3.5/3.4.0) and the mouse transcriptome.
 
 # Reference files #
 
@@ -22,6 +22,8 @@ Simulations from our paper:
 [MiSeqSim\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcTWdQd1VvVlRhYTg) [MiSeqSim\_truth.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcMTRoRWdleEFOdWc)
 
 # Older versions of the code #
+
+[JAFFA-version-1.08.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.08/JAFFA-version-1.08.tar.gz) - This version fixes some broken links in the installation script.
 
 [JAFFA-version-1.07.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.07/JAFFA-version-1.07.tar.gz) - This version switches the default reference to hg38 with annotation, genecode version 22.
 
