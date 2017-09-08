@@ -99,3 +99,19 @@ Sometimes you can run into trouble with the default pattern if either the extens
 Then you should run bpipe like this:
 
 ` bpipe run -p fastqInputFormat="%_1_*.fq.gz" `
+
+## Other errors ##
+
+If you encounter an error with JAFFA, please report it through the jaffa google group, https://groups.google.com/forum/#!forum/jaffa-project and/or list it under "issues" in the github repository. Please supply as much of the following information as possible:
+
+1. Whether you have tried to run JAFFA on the demo data, [Example] and if so, did you also encounter the error using it?
+2. What command did you use to run JAFFA
+3. What error message was observed?
+4. Please report the result of "ls -l" in the sample directory where JAFFA ran (there should be a list of files such as BT474-demo.fasta, BT474-demo.psl etc.. with their file sizes)
+5. Please report the result of "ls -l" in the directory where JAFFA was installed
+6. Please attach any log files (log_blat, log_filter and log_genome_blat) found in the sample directory
+7. Details of your system, such as OS.
+8. If it's possible, supply a reproducible example (e.g. a subset of the fastq reads which recreate the same error).
+
+
+
