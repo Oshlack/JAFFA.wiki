@@ -102,9 +102,9 @@ Then you should run bpipe like this:
 
 ## Other errors ##
 
-If you encounter an error with JAFFA, please report it through the jaffa google group, https://groups.google.com/forum/#!forum/jaffa-project and/or open a new [https://github.com/Oshlack/JAFFA/issues issue]  in the github repository. Please supply as much of the following information as possible:
+If you encounter an error with JAFFA, please report it through the [https://groups.google.com/forum/#!forum/jaffa-project](jaffa google group) and/or open a [https://github.com/Oshlack/JAFFA/issues](new issue) in the github repository. Please supply as much of the following information as possible:
 
-1. Whether you have tried to run JAFFA on the [Example demo data], and if so, did you also encounter the error using it?
+1. Whether you have tried to run JAFFA on the [Example](demo data), and if so, did you also encounter the error using it?
 2. What command did you use to run JAFFA
 3. What error message was observed?
 4. Please report the result of "ls -l" in the sample directory where JAFFA ran (there should be a list of files such as BT474-demo.fasta, BT474-demo.psl etc.. with their file sizes)
