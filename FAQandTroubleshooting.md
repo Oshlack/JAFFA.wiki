@@ -46,6 +46,15 @@ You are now ready to go. Remember to specify the genome and annotation to JAFFA.
     bpipe run -p genome=hg19 -p annotation=genCode19 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
     ```
 
+## How can I run JAFFA on long read data ##
+
+Assembled Pacbio data can be analysed by JAFFA without much change to the default settings:
+bpipe run -p readLayout=single <path to JAFFA>/JAFFA_direct.groovy <fasta file>
+
+For Nanopore data, the high error rate means JAFFA will miss some fusion. As JAFFA has been optimised for the error rate from Illumina sequencing, we suggest experimenting with some of the blat alignment setting. We had some luck detecting highly expressed fusions in nanopore data using these settings:
+bpipe run -p readLayout=single -p maxIntron=100 -p minIdTrans=90 -p contigTile=11 -p readTile=11 <path to JAFFA>/JAFFA_direct.groovy <fasta file>
+If you do find a good set of parameters please tell us!
+
 ## How long will it take to run and how much RAM is needed? ##
 
 This will depend a lot on the depth of data (e.g. the number of bases sequenced) and on which JAFFA mode was run. The Direct mode is the least computationally expensive. Assembly and Hybrid modes can use much more memory and require longer to run because of the de novo assembly step.
