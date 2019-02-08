@@ -46,13 +46,17 @@ You are now ready to go. Remember to specify the genome and annotation to JAFFA.
     bpipe run -p genome=hg19 -p annotation=genCode19 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
     ```
 
-## How can I run JAFFA on long read data ##
+## How can I run JAFFA on long read data? ##
 
 Assembled Pacbio data can be analysed by JAFFA without much change to the default settings:
-bpipe run -p readLayout=single <path to JAFFA>/JAFFA_direct.groovy <fasta file>
+   ```
+   bpipe run -p readLayout=single <path to JAFFA>/JAFFA_direct.groovy <fasta file>
+   ```
 
 For Nanopore data, the high error rate means JAFFA will miss some fusion. As JAFFA has been optimised for the error rate from Illumina sequencing, we suggest experimenting with some of the blat alignment setting. We had some luck detecting highly expressed fusions in nanopore data using these settings:
-bpipe run -p readLayout=single -p maxIntron=100 -p minIdTrans=90 -p contigTile=11 -p readTile=11 <path to JAFFA>/JAFFA_direct.groovy <fasta file>
+   ```
+   bpipe run -p readLayout=single -p maxIntron=100 -p minIdTrans=90 -p contigTile=11 -p readTile=11 <path to JAFFA>/JAFFA_direct.groovy <fasta file>
+   ```
 If you do find a good set of parameters please tell us!
 
 ## How long will it take to run and how much RAM is needed? ##
@@ -89,6 +93,20 @@ You can restrict the memory used by JAFFA through the bpipe option `--memory <n>
   1. To highlight the breakpoint, go to "Regions", "Regions Navigator" and put in `<contig break`> as the start and `<contig break`> +1 as the end. Then click "View".
 
 # Troubleshooting #
+
+## JAFFA fails during Stage get_final_list ##
+With an error like this:
+   ```
+Error in `$<-.data.frame`(`*tmp*`, known, value = "-") : 
+  replacement has 1 row, data has 0
+Calls: $<- -> $<-.data.frame
+
+   ```
+This is most often caused by having an incorrect genome reference fasta file. The genome reference fasta file
+should be created using the instruction described under point 3. at https://github.com/Oshlack/JAFFA/wiki/HowToSetUpJAFFA#installing. This file is not the same as the transcriptome reference file which you can download from the JAFFA wiki. If this is the cause of your error, install the correct fasta, remove the file which ends with _genome.psl and rerun JAFFA.
+
+Less commonly, this error can occur if JAFFA finds no fusions in the sample. This is unlikely for a regular depth sequencing dataset as even normal tissue produce trans-splicing calls. However this might happen for very low depth, simulation or high error rate datasets.
+
 
 ## BLAT fails with error: _Internal error genoFind.c 2250_ ##
 
