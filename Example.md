@@ -22,10 +22,10 @@ Or, if you only have the demo files in <data dir>, you can just type:
 ```
 
 Bpipe will giving you information about each stage in the pipeline as it run it. Let go through these in some detail.
-  1. **_Stage run\_check_** - This checks that all the required software is installed. If bpipe fails here, you may need to double check the installation.
-  1. Next bpipe with create two branches, one for each sample set. In the case of this demo, there will be one for MCF-7 and one for BTF-7. These branches will be run in parallel. You can control the number of branches running in parallel with the bpipe `-n` option. For each branch, these stages are run:
-    * **_Stage make\_dir\_using\_fastq\_names_**. Create a directory for each sample.
-    * **_Stage prepare\_reads_** Now you will see that bpipe is running Trimmomatic. With JAFFA's default setting, no trimming is actually performed, but the fastq files will be unzipped. It is possible to control the amount of trimming. See `JAFFA_stages.groovy`. During this step you may also see that JAFFA is mapping reads. This is used to filter out any pairs which map to intronic or intergenic regions, or chrM.
+1. **_Stage run\_check_** - This checks that all the required software is installed. If bpipe fails here, you may need to double check the installation.
+1. Next bpipe with create two branches, one for each sample set. In the case of this demo, there will be one for MCF-7 and one for BTF-7. These branches will be run in parallel. You can control the number of branches running in parallel with the bpipe `-n` option. For each branch, these stages are run:
+  1. **_Stage make\_dir\_using\_fastq\_names_**. Create a directory for each sample.
+  1. **_Stage prepare\_reads_** Now you will see that bpipe is running Trimmomatic. With JAFFA's default setting, no trimming is actually performed, but the fastq files will be unzipped. It is possible to control the amount of trimming. See `JAFFA_stages.groovy`. During this step you may also see that JAFFA is mapping reads. This is used to filter out any pairs which map to intronic or intergenic regions, or chrM.
     1. **_Stage run\_assembly_**. Next the reads will be assembled. The assembly involved running velveth, velvetg then oases, 6 times: once for each kmer 19, 23, 27,31 and 35, and these once to merge. If something goes wrong with the pipeline, it is often during this stage. For example you will need to ensure that your machine has enough RAM (especially if you are running samples in parallel). The assembly can be adjusted in the JAFFA script `assemble.sh`. In this demo the assembly will be fast, but in practice this stage can take a long time.
     1. _**Stage align\_transcripts\_to\_annotation**_. The assembled contigs will then be aligned to the reference transcriptome (GENCODE by default). BLAT is used for this.
     1. _**Stage filter\_transcripts**_. Preliminary filtering will be performed (this uses an R script).
