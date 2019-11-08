@@ -26,14 +26,14 @@ Bpipe will giving you information about each stage in the pipeline as it run it.
 1. Next bpipe with create two branches, one for each sample set. In the case of this demo, there will be one for MCF-7 and one for BTF-7. These branches will be run in parallel. You can control the number of branches running in parallel with the bpipe `-n` option. For each branch, these stages are run:
   1. **_Stage make\_dir\_using\_fastq\_names_**. Create a directory for each sample.
   1. **_Stage prepare\_reads_** Now you will see that bpipe is running Trimmomatic. With JAFFA's default setting, no trimming is actually performed, but the fastq files will be unzipped. It is possible to control the amount of trimming. See `JAFFA_stages.groovy`. During this step you may also see that JAFFA is mapping reads. This is used to filter out any pairs which map to intronic or intergenic regions, or chrM.
-    1. **_Stage run\_assembly_**. Next the reads will be assembled. The assembly involved running velveth, velvetg then oases, 6 times: once for each kmer 19, 23, 27,31 and 35, and these once to merge. If something goes wrong with the pipeline, it is often during this stage. For example you will need to ensure that your machine has enough RAM (especially if you are running samples in parallel). The assembly can be adjusted in the JAFFA script `assemble.sh`. In this demo the assembly will be fast, but in practice this stage can take a long time.
-    1. _**Stage align\_transcripts\_to\_annotation**_. The assembled contigs will then be aligned to the reference transcriptome (GENCODE by default). BLAT is used for this.
-    1. _**Stage filter\_transcripts**_. Preliminary filtering will be performed (this uses an R script).
-    1. _**Stage extract\_fusion\_sequences**_. The fasta sequences of the preliminary candidate will be extracted
-    1. _**Stage map\_reads**_. Reads are mapped back to the candidate fusion sequences
-    1. _**Stage get\_spanning\_reads**_. JAFFA will count the number of spanning read and spanning pairs over the break point of the fusions
-    1. _**Stage align\_transcripts\_to\_genome**_. The candidates will be aligned to the human genome using BLAT
-    1. _**Stage get\_final\_list**_. A second filtering of the candidates is done using the genomic alignment and read coverage data. A file ending in `.summary` will contain all the candidates fusions identified by JAFFA
+  1. **_Stage run\_assembly_**. Next the reads will be assembled. The assembly involved running velveth, velvetg then oases, 6 times: once for each kmer 19, 23, 27,31 and 35, and these once to merge. If something goes wrong with the pipeline, it is often during this stage. For example you will need to ensure that your machine has enough RAM (especially if you are running samples in parallel). The assembly can be adjusted in the JAFFA script `assemble.sh`. In this demo the assembly will be fast, but in practice this stage can take a long time.
+  1. _**Stage align\_transcripts\_to\_annotation**_. The assembled contigs will then be aligned to the reference transcriptome (GENCODE by default). BLAT is used for this.
+  1. _**Stage filter\_transcripts**_. Preliminary filtering will be performed (this uses an R script).
+  1. _**Stage extract\_fusion\_sequences**_. The fasta sequences of the preliminary candidate will be extracted
+  1. _**Stage map\_reads**_. Reads are mapped back to the candidate fusion sequences
+  1. _**Stage get\_spanning\_reads**_. JAFFA will count the number of spanning read and spanning pairs over the break point of the fusions
+  1. _**Stage align\_transcripts\_to\_genome**_. The candidates will be aligned to the human genome using BLAT
+  1. _**Stage get\_final\_list**_. A second filtering of the candidates is done using the genomic alignment and read coverage data. A file ending in `.summary` will contain all the candidates fusions identified by JAFFA
   1. _**Stage compile\_all\_results**_. The summary information from all samples is merged. A fasta file of candidate fusions from all samples is created.
 
 If everything runs smoothly, you should see two new files created in your working directory: `jaffa_results.csv` and `jaffa_results.fasta`. See OutputDescription for a description of the content of these files.
