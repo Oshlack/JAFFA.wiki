@@ -1,7 +1,7 @@
 # FAQ #
 
 ## How can I use a genome other than hg38? ##
-
+`Note: only relevant for JAFFA version 1`
 Download the relevant reference files from [Download](Download) if you are using hg19, hg38 or mm10, otherwise follow the instructions below to generate you own reference files. Then follow the installation instructions as you would for hg38. You can then either:
   * Edit the `genome` and `annotation` fields in JAFFA\_stages.groovy, or
   * Provide the same details during run time with the bpipe options `-p genome=<genome> -p annotation=genCode<version>`
@@ -13,6 +13,7 @@ bpipe run -p genome=mm10 -p annotation=genCodeVM4 <path to JAFFA>/JAFFA_direct.g
 If you have a favourite genome that is currently not supported write us an email and we'll looking into either providing the reference files, or follow the instructions below on how to generate them yourself.
 
 ## How can I generate the reference files for a non-supported genome? ##
+`Note: only relevant for JAFFA version 1`
 
 If you want to search for fusions using a genome other than hg19, hg38 or mm10 follow the instructions below. This will only work for genomes supported by UCSC and requires you to have bedtools installed. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in the root directory of JAFFA.
 
@@ -48,16 +49,23 @@ You are now ready to go. Remember to specify the genome and annotation to JAFFA.
 
 ## How can I run JAFFA on long read data? ##
 
-Assembled Pacbio data can be analysed by JAFFA without much change to the default settings:
+This will depend on how noisy your data is. 
+
+If you have polished data with a low error rate, such as assembled Pacbio data you should run:
    ```
-   bpipe run -p readLayout=single <path to JAFFA>/JAFFA_direct.groovy <fasta file>
+   bpipe run -p readLayout=single <path to JAFFA>/JAFFA_direct.groovy <.fasta or fastq.gz file>
    ```
 
-For Nanopore data, the high error rate means JAFFA will miss some fusion. As JAFFA has been optimised for the error rate from Illumina sequencing, we suggest experimenting with some of the blat alignment setting. We had some luck detecting highly expressed fusions in nanopore data using these settings:
+For raw data with a high error rate, such as nanopore, use the special long read pipeline, JAFFAL:
+   ```
+   bpipe run <path to JAFFA>/JAFFAL.groovy <.fasta or fastq.gz file>
+   ```
+
+<!---
    ```
    bpipe run -p readLayout=single -p maxIntron=100 -p minIdTrans=90 -p contigTile=11 -p readTile=11 <path to JAFFA>/JAFFA_direct.groovy <fasta file>
    ```
-If you do find a good set of parameters please tell us!
+-->
 
 ## How long will it take to run and how much RAM is needed? ##
 
@@ -67,8 +75,8 @@ Some examples of the range to expect (based on datasets we've run on):
 
 Direct mode on 100bp paired-end reads
   * Reads: 2.5-40 million
-  * RAM: Always less than 10 GB
-  * Time: 1.5-40 CPU hours
+  * RAM: Around 10 GB or less
+  * Time: 1-20 CPU hours (single thread)
 
 Assembly mode on 50bp paired-end reads
   * Reads: 14-42 million
@@ -78,7 +86,7 @@ Assembly mode on 50bp paired-end reads
 Hybrid mode on 100bp paired-end reads
   * Reads: 2.5-40 million
   * RAM: 4-75 GB
-  * Time: 4-60 CPU hours
+  * Time: 4-40 CPU hours
 
 ## Is it possible for JAFFA (OASES) to set a hard memory limit? ##
 
