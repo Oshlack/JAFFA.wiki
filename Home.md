@@ -4,6 +4,6 @@ JAFFA is a multi-step pipeline that takes either raw RNA-Seq reads, or pre-assem
   * See our full [example](Example)
   * Get details about the [output](OutputDescription) of JAFFA
   * Our paper, [JAFFA: High sensitivity transcriptome-focused fusion gene detection](http://genomemedicine.com/content/7/1/43/abstract), just came out at Genome Medicine! (May 11th 2015)
-  * ** JAFFA 2.0 now released (Nov. 2020) ** which calls fusions in long reads such as ONT and runs significantly faster for short reads.
+  * **JAFFA 2.0 now released (Nov. 2020)** which calls fusions in long reads such as ONT and runs significantly faster for short reads.
 
 Please feel free to email us with comments and feedback or post them on the [google group](http://groups.google.com/group/jaffa-project). We are always happy to get feedback about our software, whether it's good or bad.
