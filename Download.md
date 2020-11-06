@@ -1,13 +1,16 @@
 # Latest JAFFA release #
 
-[JAFFA-version-1.09.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.09/JAFFA-version-1.09.tar.gz) - This version fixes bugs related to compatibility with the latest R/bioconductor (3.5/3.4.0) and the mouse transcriptome.
+[JAFFA-version-2.00.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-2.00/JAFFA-version-2.00.tar.gz) - Major new release to support long reads such as ONT, and major speed up for short reads). Note, only compatible the hg38 reference.
+
+[JAFFA-version-1.09.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.09/JAFFA-version-1.09.tar.gz) - Use this older version for mouse, or human hg19.
 
 # Reference files #
 
 You will also need one of these supporting reference files:
-  * [JAFFA\_REFERENCE\_FILES\_HG38\_GENCODE22.tar.gz](https://figshare.com/articles/JAFFA_REFERENCE_FILES_HG38_GENCODE22_tar_gz/9210323) - Files for hg38 (JAFFA 1.07+ assumes this reference by default), or
-  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://figshare.com/articles/JAFFA_REFERENCE_FILES_HG19_GENCODE19_tar_gz/9210467) - Files for hg19
-  * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://figshare.com/articles/Untitled_Item/9211226) - Files for mouse (mm10)
+  * [JAFFA_REFERENCE_FILES_HG38_GENCODE22.V2.tar.gz]
+(https://figshare.com/articles/online_resource/JAFFA_REFERENCE_FILES_HG38_GENCODE22_V2_tar_gz/13198538) - Files for hg38 (JAFFA 1.07+ assumes this reference by default), or
+  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://figshare.com/articles/JAFFA_REFERENCE_FILES_HG19_GENCODE19_tar_gz/9210467) - Files for hg19 (JAFFA version 1 only)
+  * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://figshare.com/articles/Untitled_Item/9211226) - Files for mouse (mm10) (JAFFA version 1 only)
 
 Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on running JAFFA with either the hg38 or mm10 reference.
 
