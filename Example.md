@@ -59,3 +59,11 @@ Hybrid give you the best of both assembly and direct. Again, create and change i
 ```
 <JAFFA dir>/tools/bin/bpipe run <JAFFA dir>/JAFFA_hybrid.groovy <data dir>/BT474-demo_*.fastq.gz <data dir>/MCF7-demo_*.fastq.gz
 ```
+
+# JAFFA - Long #
+To run JAFFA on noisy long reads run with the JAFFAL pipeline:
+```
+<JAFFA dir>/tools/bin/bpipe run <JAFFA dir>/JAFFAL.groovy <data dir>/*.fastq.gz 
+```
+JAFFAL runs a similar pipeline to "Direct", but uses the ONT aligner minimap2.
+Note, JAFFAL won't complete on the demo data due to the short read-length.
