@@ -1,5 +1,25 @@
 # FAQ #
 
+## How can I run JAFFA on long read data? ##
+
+This will depend on how noisy your data is. 
+
+If you have polished data with a low error rate, such as assembled Pacbio data you should run:
+   ```
+   bpipe run -p readLayout=single <path to JAFFA>/JAFFA_direct.groovy <.fasta or fastq.gz files>
+   ```
+
+For raw data with a high error rate, such as nanopore, use the special long read pipeline, JAFFAL:
+   ```
+   bpipe run <path to JAFFA>/JAFFAL.groovy <.fasta or fastq.gz files>
+   ```
+
+<!---
+   ```
+   bpipe run -p readLayout=single -p maxIntron=100 -p minIdTrans=90 -p contigTile=11 -p readTile=11 <path to JAFFA>/JAFFA_direct.groovy <fasta file>
+   ```
+-->
+
 ## How can I use a genome other than hg38? ##
 `Note: only relevant for JAFFA version 1`
 Download the relevant reference files from [Download](Download) if you are using hg19, hg38 or mm10, otherwise follow the instructions below to generate you own reference files. Then follow the installation instructions as you would for hg38. You can then either:
@@ -46,26 +66,6 @@ You are now ready to go. Remember to specify the genome and annotation to JAFFA.
     ```
     bpipe run -p genome=hg19 -p annotation=genCode19 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
     ```
-
-## How can I run JAFFA on long read data? ##
-
-This will depend on how noisy your data is. 
-
-If you have polished data with a low error rate, such as assembled Pacbio data you should run:
-   ```
-   bpipe run -p readLayout=single <path to JAFFA>/JAFFA_direct.groovy <.fasta or fastq.gz file>
-   ```
-
-For raw data with a high error rate, such as nanopore, use the special long read pipeline, JAFFAL:
-   ```
-   bpipe run <path to JAFFA>/JAFFAL.groovy <.fasta or fastq.gz file>
-   ```
-
-<!---
-   ```
-   bpipe run -p readLayout=single -p maxIntron=100 -p minIdTrans=90 -p contigTile=11 -p readTile=11 <path to JAFFA>/JAFFA_direct.groovy <fasta file>
-   ```
--->
 
 ## How long will it take to run and how much RAM is needed? ##
 
