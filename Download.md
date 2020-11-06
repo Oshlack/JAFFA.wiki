@@ -7,8 +7,7 @@
 # Reference files #
 
 You will also need one of these supporting reference files:
-  * [JAFFA_REFERENCE_FILES_HG38_GENCODE22.V2.tar.gz]
-(https://figshare.com/articles/online_resource/JAFFA_REFERENCE_FILES_HG38_GENCODE22_V2_tar_gz/13198538) - Files for hg38 (JAFFA 1.07+ assumes this reference by default), or
+  * [JAFFA_REFERENCE_FILES_HG38_GENCODE22.V2.tar.gz](https://figshare.com/articles/online_resource/JAFFA_REFERENCE_FILES_HG38_GENCODE22_V2_tar_gz/13198538) - Files for hg38 (JAFFA 1.07+ assumes this reference by default), or
   * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://figshare.com/articles/JAFFA_REFERENCE_FILES_HG19_GENCODE19_tar_gz/9210467) - Files for hg19 (JAFFA version 1 only)
   * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://figshare.com/articles/Untitled_Item/9211226) - Files for mouse (mm10) (JAFFA version 1 only)
 
