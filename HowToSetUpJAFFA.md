@@ -49,18 +49,19 @@ For noisy long reads such as ONT or raw PacBio data, use JAFFAL, which is simila
 Unzipped .fasta files may also be provided to the pipeline.
 
 
-## Hybrid ##
-
-This is a combination of the previous two modes. First JAFFA will call Velvet and Oases to assemble the reads. It will then search for fusions from amongst the assembled contigs. Next it will map reads to both the known reference transcriptome and the assembled transcriptome. It will then search for fusions from amongst the unmapped reads.
-```
-<path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFA_hybrid.groovy <path_to_directory with fastq files>/*.gz
-```
-
 ## Assembly ##
 JAFFA will call Velvet and Oases to assemble the reads. It will then search for fusions from amongst the assembled contigs.
 ```
 <path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFA.groovy <path_to_directory with fastq files>/*.gz
 ```
+
+## Hybrid ##
+
+This is a combination of the Direct and Assembly modes. First JAFFA will call Velvet and Oases to assemble the reads. It will then search for fusions from amongst the assembled contigs. Next it will map reads to both the known reference transcriptome and the assembled transcriptome. It will then search for fusions from amongst the unmapped reads.
+```
+<path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFA_hybrid.groovy <path_to_directory with fastq files>/*.gz
+```
+
 
 <a href='Hidden comment: 
 == Stages in the pipeline ==
