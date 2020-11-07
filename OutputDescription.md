@@ -9,7 +9,7 @@ This is an excel readable table that summarises the fusions found. It has the fo
   * **gap (kb)** - How far apart are the breakpoints in the genome? This is only really relevant for intrachromosomal events.
   * **spanning pairs** - The number of read-pairs, where each read in the pair aligns entirely on either side of the breakpoint. 
 For fusions with multiple breakpoints, the same spanning pairs will be reported for all breakpoints, i.e. counted multiple times. Therefore they are likely to be overestimated for minor isoforms. For some modes, you might see a "-". This indicates that no spanning pairs were found, but that the contig had only a small amount of flanking sequence to align reads to. i.e. the spanning pairs results may not be indicative of the true support for the fusion event. 
-  * **spanning reads** - The number of reads aligning to the breakpoint, with at least 15 bases of flanking sequence either side (by default).
+  * **spanning reads** - The number of reads which cover the breakpoint.
   * **inframe** - Do the fusion genes share the same frame? Note that this is only calculated if "aligns" is true. Otherwise "NA" is given.
   * **aligns** - This indicates whether both breaks points lie on intron-exon boundaries. This would be consistent with a genomic breakpoint in an intron and splice sites being preserved.
   * **rearrangement** - This is true if the genes are on different chromosomes, if there was an inverse, or any other rearrangement, such as direction, i.e. anything inconsistent with the structure of the human reference genome.
