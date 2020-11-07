@@ -12,9 +12,9 @@ In this wiki we describe how to install JAFFA and give some basic instructions t
    ```
   5. If you don't already have it, you will need to install [R](http://www.r-project.org/). Note that the R package, IRanges, must be installed.
   6. If needed, configure the JAFFA pipeline options for your data. Note, this is often not necessary as JAFFA can work out of the box with default values. Changing the defaults can be done either by editing the `JAFFA_stages.groovy` file, or by passing the parameters to bpipe when you run JAFFA.
-    > _`readLayout`_ - change to "single" if you have single-end reads otherwise paired-end is assumed.
-    > _`genomeFasta`_ - this is the path to the human genome. If you leave this unchanged it will default to the directory of the JAFFA package and use hg38.
-    > _`fastqInputFormat`_ - This tells bpipe how to split on samples and group of read pairs. The default should work if your reads are named like `SampleA_1.fastq.gz SampleA_2.fastq.gz SampleB_1.fastq.gz SampleB_2.fastq.gz` etc. JAFFA will create one directory for each sample. If you find this does not happen in a way you expect, you might need to adjust this variable. See [this](http://docs.bpipe.org/Commands/Commands/) bpipe doc page for more information. Also, you may need to change this parameter if your reads have the `fq` extension instead of `fastq`.
+    _`readLayout`_ - change to "single" if you have single-end reads otherwise paired-end is assumed.
+    _`genomeFasta`_ - this is the path to the human genome. If you leave this unchanged it will default to the directory of the JAFFA package and use hg38.
+    _`fastqInputFormat`_ - This tells bpipe how to split on samples and group of read pairs. The default should work if your reads are named like `SampleA_1.fastq.gz SampleA_2.fastq.gz SampleB_1.fastq.gz SampleB_2.fastq.gz` etc. JAFFA will create one directory for each sample. If you find this does not happen in a way you expect, you might need to adjust this variable. See [this](http://docs.bpipe.org/Commands/Commands/) bpipe doc page for more information. Also, you may need to change this parameter if your reads have the `fq` extension instead of `fastq`.
 
 # Input Type #
 
