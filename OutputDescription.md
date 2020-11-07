@@ -7,7 +7,8 @@ This is an excel readable table that summarises the fusions found. It has the fo
   * **fusion genes** - The gene symbols for the genes involved in the fusion event. When the fusion is inframe, JAFFA infers the transcriptional direction and orders the names accordingly.
   * **chrom1**/**chrom2**/**base1**/**base2** - The position of the breakpoints in the genome. Where 1 and 2 are given in the same order as the gene names above. 
   * **gap (kb)** - How far apart are the breakpoints in the genome? This is only really relevant for intrachromosomal events.
-  * **spanning pairs** - The number of read-pairs, where each read in the pair aligns entirely on either side of the breakpoint. You might see a "-" in some of these. This indicates that no spanning pairs were found, but that the contig had only a small amount of flanking sequence to align reads to. i.e. the spanning pairs results may not be indicative of the true support for the fusion event.
+  * **spanning pairs** - The number of read-pairs, where each read in the pair aligns entirely on either side of the breakpoint. 
+For fusions with multiple breakpoints, the same spanning pairs will be reported for all breakpoints, i.e. counted multiple times. Therefore they are likely to be overestimated for minor isoforms. For some modes, you might see a "-". This indicates that no spanning pairs were found, but that the contig had only a small amount of flanking sequence to align reads to. i.e. the spanning pairs results may not be indicative of the true support for the fusion event. 
   * **spanning reads** - The number of reads aligning to the breakpoint, with at least 15 bases of flanking sequence either side (by default).
   * **inframe** - Do the fusion genes share the same frame? Note that this is only calculated if "aligns" is true. Otherwise "NA" is given.
   * **aligns** - This indicates whether both breaks points lie on intron-exon boundaries. This would be consistent with a genomic breakpoint in an intron and splice sites being preserved.
@@ -15,10 +16,11 @@ This is an excel readable table that summarises the fusions found. It has the fo
   * **contig** - Either the read ID or the contig ID from the assembly.
   * **contig break** - At what position in the read or contig is the breakpoint.
   * **classification** - This is the prioritisation of the fusions. It is decided in the following way:
-    * `HighConfidence` - aligns to exons and has at least one spanning read and one spanning pair
-    * `MediumConfidence` - aligns to exons and has at least one spanning read or one spanning pair (but not both)
-    * `LowConfidence` - does not align to exons but has at least two spanning read and one spanning pair
-  * **known** - Is the fusion reported in the Mitelman databse?
+    * `HighConfidence` - aligns to exons and has at least one spanning read and one spanning pair (paired-end data) or multiple spanning reads (single-end data).
+    * `MediumConfidence` - aligns to exons and has at least two spanning read
+    * `LowConfidence` - does not align to exons but has at least one spanning read and one spanning pair (paired-end data) or multiple spanning reads (single-end data)
+    * `PotentialTransSplicing` - aligns to exons, has one spanning read and no spanning pairs. These are often seen in healthy samples.
+  * **known** - Is the fusion reported in the Mitelman databse? Fusions seen in the Mitelman database get bumped up a classification group.
 
 In our validation tests, almost all true positives were classified as `HighConfidence` or `MediumConfidence`, and all false positives were classified as `LowConfidence`. Therefore we recommend focusing on the `High` and `Medium` candidates.
 
