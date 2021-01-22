@@ -22,12 +22,12 @@ The input to JAFFA should be either reads which have been gzipped. i.e. with an 
 
 # Running #
 
-Create and change into the directory where you intend the output files of JAFFA to be placed. You then have a choice of four JAFFA running modes: Direct, Hybrid, Assembly, and Long. Which mode to use will depend on your read length and error rate.
+Create and change into the directory where you intend the output files of JAFFA to be placed. You then have a choice of four JAFFA running modes: Direct, Hybrid, Assembly and Long. Which mode to use will depend on your read length and error rate.
 
 ## When to use which mode? ##
 
-  * For low error rate sequencing with 100bp reads or longer (most common), we recommend the direct mode, JAFFA_Direct.groovy. This would include Illumina sequencing as well as long read polished or assembled data.
-  * For high error long reads, use the long mode, JAFFAL.groovy. This would include ONT data or raw PacBio.
+  * For low error rate sequencing with 100bp reads or longer (most common), we recommend the direct mode, JAFFA_Direct.groovy. This would include Illumina sequencing as well as long assembled data.
+  * For high error long reads, use the long mode, JAFFAL.groovy. This would include ONT or PacBio data.
   * For low error rate sequencing of 70-95bp, the hybrid mode is the most sensitive, JAFFA_hybrid.groovy. However, because it involves assembly, it requires a lot of memory and CPU time. If computational resources are a constraint, we recommend using the direct method.
   * For low error rate short reads of <70bp you can use the Assembly mode, JAFFA_assembly.groovy. Assembly may be useful if you are interested in the full transcript sequence of fusion genes as these will be reconstructed in this mode.
 
@@ -42,7 +42,7 @@ In this mode, you can also search for fusions in pre-assembled transcriptomes, b
 ```
 
 ## Long (JAFFAL) ##
-For noisy long reads such as ONT or raw PacBio data, use JAFFAL, which is similar to the Direct pipeline in concept, but uses the accurate ONT aligner minimap2 to maximise sensitivity for fusion detection.
+For noisy long reads such as ONT or PacBio data, use JAFFAL, which is similar to the Direct pipeline in concept, but uses the accurate ONT aligner minimap2 to maximise sensitivity for fusion detection.
 ```
 <path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFAL.groovy <path_to_directory with fastq files>/*fastq.gz
 ```
