@@ -1,6 +1,6 @@
 # Latest JAFFA release #
 
-[JAFFA-version-2.00.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-2.00/JAFFA-version-2.00.tar.gz) - Major new release to support long reads such as ONT, and major speed up for short reads). Note, only compatible the hg38 reference.
+[JAFFA-version-2.1.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-2.1/JAFFA-version-2.1.tar.gz) - Major new release to support long reads such as ONT, and major speed up for short reads). Note, only compatible the hg38 reference.
 
 [JAFFA-version-1.09.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-1.09/JAFFA-version-1.09.tar.gz) - Use this older version for mouse, or human hg19.
 
