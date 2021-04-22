@@ -18,10 +18,11 @@ Please see [FAQandTroubleshooting](FAQandTroubleshooting) for instructions on ru
 [Demo data](https://drive.google.com/open?id=0B1FwZagazjpcRnV4OFVUZlFIeUk) - See [Example](Example) for running the demo
 
 
-Simulations from our paper:
+Simulations from our papers:
   * BEERS (no fusions) - [BEERS\_1.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpccG9Pc193bXM1ajg) [BEERS\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcNUpySjBqVERiSlE)
   * MiSeq (120 fusions) -  [MiSeqSim\_1.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcbVVFOXo5TERTRFk) 
 [MiSeqSim\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcTWdQd1VvVlRhYTg) [MiSeqSim\_truth.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcMTRoRWdleEFOdWc)
+  * ONT and PacBio (2500 fusions) - [LongReadFusionSimulation.tar.gz](https://ndownloader.figshare.com/files/27676470)
 
 # Older versions of the code #
 
