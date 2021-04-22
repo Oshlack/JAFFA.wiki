@@ -66,4 +66,4 @@ To run JAFFA on noisy long reads run with the JAFFAL pipeline:
 <JAFFA dir>/tools/bin/bpipe run <JAFFA dir>/JAFFAL.groovy <data dir>/*.fastq.gz 
 ```
 JAFFAL runs a similar pipeline to "Direct", but uses the ONT aligner minimap2.
-Note, JAFFAL won't complete on the demo data due to the short read-length.
+Note, JAFFAL won't complete on the demo data due to the short read-length, but you can test JAFFAL using our [simulated data](https://ndownloader.figshare.com/files/27676470).
