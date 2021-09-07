@@ -15,6 +15,7 @@ Bpipe options:
 
 JAFFA options:
   * _**readLayout** - used to specify single end reads (otherwise paired is assumed). e.g. "-p readLayout="single" '
-  *_**genome**_and_**annotation**_- should be used to change the reference from the default of hg19. e.g. "-p genome=mm10 -p annotation=genCodeVM4"_
+  * _**genome**_and_**annotation**_- should be used to change the reference from the default of hg19. e.g. "-p genome=mm10 -p annotation=genCodeVM4"_
+  * _**refBase**_ - sets the location of the reference files for JAFFA if outside the code installation area. e.g. "-p refBase=<ref directory>" 
 
   * see the variables at the head of `JAFFA_stages.groovy` for a full list
