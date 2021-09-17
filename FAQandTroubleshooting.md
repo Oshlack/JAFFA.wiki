@@ -11,7 +11,7 @@ For long read PacBio of Nanopore use the special long read pipeline, JAFFAL:
 Working within the directory where JAFFA is installed:
 1. Download the relevant reference tarball from [Download](Download) and untar it e.g. `tar -xvf JAFFA_REFERENCE_FILES_HG19_GENCODE19.tar.gz`
 2. Download the corresponding reference genome file from UCSC for [hg19](wget http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz) or [mm10](https://hgdownload.cse.ucsc.edu/goldenPath/mm10/bigZips/mm10.fa.gz) and unzip it e.g. `gunzip hg19.fa.gz`
-3. `FOR JAFFA version 2+ only`: create blast reference files by running the following command (e.g. for hg19)
+3. Create blast reference files by running the following command (e.g. for hg19)
 ```
    tools/ncbi-blast-2.9.0+/bin/makeblastdb -in hg19_genCode19.fa -dbtype nucl -out hg19_genCode19_blast
 ```
@@ -53,7 +53,12 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
     bowtie2-build Masked_hg19.fa Masked_hg19
     ```
 
-6. **Add a file of known fusions**. For human the fusions found in your dataset will be compared against this list. It not really relevant for other genome, but the file is expected by JAFFA to run correctly. You could either copy the known_fusions.txt file from one of the provided reference datasets. Or create an empty file with `touch known_fusions.txt`
+6. **Create references for blast**. Running the following command (e.g. for hg19)
+```
+   tools/ncbi-blast-2.9.0+/bin/makeblastdb -in hg19_genCode19.fa -dbtype nucl -out hg19_genCode19_blast
+```
+
+7. **Add a file of known fusions**. For human the fusions found in your dataset will be compared against this list. It not really relevant for other genome, but the file is expected by JAFFA to run correctly. You could either copy the known_fusions.txt file from one of the provided reference datasets. Or create an empty file with `touch known_fusions.txt`
 
 You are now ready to go. Remember to specify the genome and annotation to JAFFA. JAFFA assumes that you have use consistent file naming like the examples above (e.g. <genome>_<annotation>.<extension> or Masked_<genome>.<extension>).
     ```
@@ -64,7 +69,9 @@ You are now ready to go. Remember to specify the genome and annotation to JAFFA.
 
 This will depend a lot on the depth of data (e.g. the number of bases sequenced) and on which JAFFA mode was run. The Direct mode is the least computationally expensive. Assembly and Hybrid modes can use much more memory and require longer to run because of the de novo assembly step.
 
-Some examples of the range to expect (based on datasets we've run on):
+Version 2 of JAFFA will process an average sized RNA-Seq sample in a few hours and around 20GB of RAM.
+
+Version 1 is signficantly slower than version 2. Some examples of the range to expect for version 1 (based on datasets we've run on):
 
 Direct mode on 100bp paired-end reads
   * Reads: 2.5-40 million
