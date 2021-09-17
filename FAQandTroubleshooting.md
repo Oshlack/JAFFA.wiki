@@ -68,9 +68,9 @@ You are now ready to go. Remember to specify the genome and annotation to JAFFA.
 
 This will depend a lot on the depth of data (e.g. the number of bases sequenced) and on which JAFFA mode was run. The Direct mode is the least computationally expensive. Assembly and Hybrid modes can use much more memory and require longer to run because of the de novo assembly step.
 
-Version 2 of JAFFA will process an average sized RNA-Seq sample in a few hours and around 20GB of RAM.
+Version 2 of JAFFA will process an average sized RNA-Seq sample in a few hours and around 20GB of RAM (using multiple threads).
 
-Version 1 is signficantly slower than version 2. Some examples of the range to expect for version 1 (based on datasets we've run on):
+Version 1 is single threaded and significantly slower than version 2. Some examples of the range to expect for version 1 (based on datasets we've run on):
 
 Direct mode on 100bp paired-end reads
   * Reads: 2.5-40 million
