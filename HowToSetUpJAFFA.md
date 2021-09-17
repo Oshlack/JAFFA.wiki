@@ -5,7 +5,7 @@ In this wiki we describe how to install JAFFA and give some basic instructions t
 
   1. [Download](Download) the JAFFA package and untar it: `tar -zxvf JAFFA-version-X.XX.tar.gz` (replacing X.XX with the version number)
   2. [Download](Download) the JAFFA reference files and untar inside the JAFFA-version-X.XX directory: `tar -zxvf JAFFA_REFERENCE_FILES......tar.gz`
-  3. _for hg19 and mm10_ reference files, follow the additional steps described [here](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-run-jaffa-with-hg19-or-mm10)
+  3. _For hg19 and mm10_ reference files, follow the additional steps described [here](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-run-jaffa-with-hg19-or-mm10)
   4. Before running JAFFA, there are quite a few other programs which must be installed. For this you will need **gcc version >= 4.9** and wget. Run the following script in the directory where you installed JAFFA (note linux only is supported currently). When it is finished, check that all paths are filled in the file tools.groovy.
    ```
    ./install_linux64.sh
