@@ -9,7 +9,7 @@ Bpipe commands:
   * _**log**_ - a log of all the info bpipe outputs to stdout. This can be useful for monitoring jobs which are running in the background.
 
 Bpipe options:
-  * **_-n_** - limits the number of samples run in parallel
+  * **_-n_** - set the number of threads
   * **_-r_** - will create a html report of the running time for the pipeline.
   * **_-p_** - set a JAFFA option (see below)
 
