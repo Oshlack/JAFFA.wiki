@@ -2,7 +2,7 @@
 
 ## How can I run JAFFA on long read data? ##
 
-For long read PacBio of Nanopore use the special long read pipeline, JAFFAL:
+For long read PacBio or Nanopore use the special long read pipeline, JAFFAL:
    ```
    bpipe run <path to JAFFA>/JAFFAL.groovy <.fasta or fastq.gz files>
    ```
@@ -10,7 +10,7 @@ For long read PacBio of Nanopore use the special long read pipeline, JAFFAL:
 ## How can I run JAFFA with hg19 or mm10? ##
 Working within the directory where JAFFA is installed:
 1. Download the relevant reference tarball from [Download](Download) and untar it e.g. `tar -xvf JAFFA_REFERENCE_FILES_HG19_GENCODE19.tar.gz`
-2. Download the corresponding reference genome file from UCSC for [hg19](wget http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz) or [mm10](https://hgdownload.cse.ucsc.edu/goldenPath/mm10/bigZips/mm10.fa.gz) and unzip it e.g. `gunzip hg19.fa.gz`
+2. Download the corresponding reference genome file from UCSC for [hg19](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz) or [mm10](https://hgdownload.cse.ucsc.edu/goldenPath/mm10/bigZips/mm10.fa.gz) and unzip it e.g. `gunzip hg19.fa.gz`
 3. Create blast reference files by running the following command (e.g. for hg19)
 ```
    tools/ncbi-blast-2.9.0+/bin/makeblastdb -in hg19_genCode19.fa -dbtype nucl -out hg19_genCode19_blast
@@ -26,7 +26,6 @@ bpipe run -p genome=mm10 -p annotation=genCodeVM4 <path to JAFFA>/JAFFA_direct.g
 If you have a favourite genome that is currently not supported write us an email and we'll looking into either providing the reference files, or follow the instructions below on how to generate them yourself.
 
 ## How can I generate the reference files for a non-supported genome? ##
-`Note: only relevant for JAFFA version 1`
 
 If you want to search for fusions using a genome other than hg19, hg38 or mm10 follow the instructions below. This will only work for genomes supported by UCSC and requires you to have bedtools installed. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in the root directory of JAFFA.
 
