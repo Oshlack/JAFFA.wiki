@@ -2,27 +2,20 @@
 
 ## How can I run JAFFA on long read data? ##
 
-This will depend on how noisy your data is. 
-
-If you have polished data with a low error rate, such as assembled Pacbio data you should run:
-   ```
-   bpipe run -p readLayout=single <path to JAFFA>/JAFFA_direct.groovy <.fasta or fastq.gz files>
-   ```
-
-For raw data with a high error rate, such as nanopore, use the special long read pipeline, JAFFAL:
+For long read PacBio of Nanopore use the special long read pipeline, JAFFAL:
    ```
    bpipe run <path to JAFFA>/JAFFAL.groovy <.fasta or fastq.gz files>
    ```
 
-<!---
-   ```
-   bpipe run -p readLayout=single -p maxIntron=100 -p minIdTrans=90 -p contigTile=11 -p readTile=11 <path to JAFFA>/JAFFA_direct.groovy <fasta file>
-   ```
--->
-
-## How can I use a genome other than hg38? ##
-`Note: only relevant for JAFFA version 1`
-Download the relevant reference files from [Download](Download) if you are using hg19, hg38 or mm10, otherwise follow the instructions below to generate you own reference files. Then follow the installation instructions as you would for hg38. You can then either:
+## How can I run JAFFA with hg19 or mm10? ##
+Working within the directory where JAFFA is installed:
+1. Download the relevant reference tarball from [Download](Download) and untar it e.g. `tar -xvf JAFFA_REFERENCE_FILES_HG19_GENCODE19.tar.gz`
+2. Download the corresponding reference genome file from UCSC for [hg19](wget http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz) or [mm10](https://hgdownload.cse.ucsc.edu/goldenPath/mm10/bigZips/mm10.fa.gz) and unzip it e.g. `gunzip hg19.fa.gz`
+3. `FOR JAFFA version 2+ only`: create blast reference files by running the following command (e.g. for hg19)
+```
+   tools/ncbi-blast-2.9.0+/bin/makeblastdb -in hg19_genCode19.fa -dbtype nucl -out hg19_genCode19_blast
+```
+Reference file installation in complete. You can then either:
   * Edit the `genome` and `annotation` fields in JAFFA\_stages.groovy, or
   * Provide the same details during run time with the bpipe options `-p genome=<genome> -p annotation=genCode<version>`
 Here is an example for mouse:
