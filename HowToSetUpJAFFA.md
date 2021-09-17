@@ -5,8 +5,8 @@ In this wiki we describe how to install JAFFA and give some basic instructions t
 
   1. [Download](Download) the JAFFA package and untar it: `tar -zxvf JAFFA-version-X.XX.tar.gz` (replacing X.XX with the version number)
   2. [Download](Download) the JAFFA reference files and untar inside the JAFFA-version-X.XX directory: `tar -zxvf JAFFA_REFERENCE_FILES......tar.gz`
-  3. _JAFFA version 1 only. This step is not necessary for version 2 as the genome is included in the reference file._ Download the human genome version [hg38](http://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz), from [UCSC](http://hgdownload.cse.ucsc.edu/downloads.html) and unzip it (gunzip hg38.fa.gz). By default JAFFA will be expecting this file to be in the root of the JAFFA code directory. You can either copy it there, create a symbolic link to it (`ln -s <path_to_hg38> <path_to_JAFFA_directory>`), provide the path to your `hg38.fa` file in the pipeline file `JAFFA_stages.groovy` or pass it when you run the JAFFA command. Note that JAFFA expects the UCSC version of the genome. Other versions (e.g. Ensembl) aren't compatible with JAFFA's reference files. This is also true if you are using hg19 or mm10. 
-  4. Before running JAFFA, there are quite a few other programs which must be installed. For this you will need gcc version >= 4.9 and wget. Run the following script in the directory where you installed JAFFA (note linux only is supported currently). When it is finished, check that all paths are filled in the file tools.groovy.
+  3. _for hg19 and mm10 reference files, follow the additional steps described [here](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-run-jaffa-with-hg19-or-mm10)
+  4. Before running JAFFA, there are quite a few other programs which must be installed. For this you will need **gcc version >= 4.9** and wget. Run the following script in the directory where you installed JAFFA (note linux only is supported currently). When it is finished, check that all paths are filled in the file tools.groovy.
    ```
    ./install_linux64.sh
    ```
