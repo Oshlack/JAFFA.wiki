@@ -1,6 +1,6 @@
 # Latest JAFFA release #
 
-[JAFFA-version-2.1.tar.gz](https://github.com/Oshlack/JAFFA/releases/download/version-2.1/JAFFA-version-2.1.tar.gz) - Major new release to support long reads such as ONT, and major speed up for short reads)
+[Download the latest release](https://github.com/Oshlack/JAFFA/releases/) 
 
 # Reference files #
 
