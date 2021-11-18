@@ -1,6 +1,7 @@
 # Latest JAFFA release #
 
-[Download the latest release](https://github.com/Oshlack/JAFFA/releases/) 
+Download the latest (or older) releases from the github release page:
+ * [https://github.com/Oshlack/JAFFA/releases/](https://github.com/Oshlack/JAFFA/releases/) 
 
 # Reference files #
 
