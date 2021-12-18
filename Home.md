@@ -8,3 +8,5 @@ JAFFA is a multi-step pipeline that takes either raw RNA-Seq reads, or pre-assem
   * **Our new preprint (April 2021)** - [JAFFAL: Detecting fusion genes with long read transcriptome sequencing](https://www.biorxiv.org/content/10.1101/2021.04.26.441398v1) - is now available on bioRxiv
 
 Please feel free to email us with comments and feedback or post them on the [google group](http://groups.google.com/group/jaffa-project). We are always happy to get feedback about our software, whether it's good or bad.
+
+JAFFA is available under the GPL open source license and contributions to the software are welcome.
