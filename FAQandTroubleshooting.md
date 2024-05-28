@@ -136,7 +136,7 @@ Then you should run bpipe like this:
 
 ## Other errors ##
 
-If you encounter an error with JAFFA, please report it through the [jaffa google group](https://groups.google.com/forum/#!forum/jaffa-project) and/or open a [new issue](https://github.com/Oshlack/JAFFA/issues) in the github repository. Please supply as much of the following information as possible:
+If you encounter an error with JAFFA, please open a [new issue](https://github.com/Oshlack/JAFFA/issues) in the github repository. Please supply as much of the following information as possible:
 
 1. Whether you have tried to run JAFFA on the [demo data](Example), and if so, did you also encounter the error using it?
 2. What command did you use to run JAFFA
