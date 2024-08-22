@@ -1,7 +1,49 @@
 In this wiki we describe how to install JAFFA and give some basic instructions to start running it. JAFFA is designed to be run on the bash command-line in linux. Having an understanding of bash (and R) would be useful to understand what the pipeline is doing, but isn't essential.
 
 
-# Installing #
+# Installing
+
+## Container installation
+JAFFA has an official Docker image at [`davidsongroup/jaffa`](https://hub.docker.com/r/davidsongroup/jaffa). The container image bundles all dependencies, so all you will need is a container platform such as Docker or Apptainer (formerly Singularity). As an added bonus, everything is prebuilt, so all you need to do is wait for a ~700MB compressed image download. This image has the same functionality as the regular version of JAFFA.
+
+The JAFFA image does **not** bundle reference files. You will need to download the reference files and extract them into any directory, let's say `$REF_DIR`. JAFFA expects references to be found under `/ref/`, so you will need to bind this. All pipeline files (`JAFFA_direct.groovy`, `JAFFA_assembly.groovy`, `JAFFA_hybrid.groovy`, `JAFFAL.groovy`) can be found under the `/JAFFA/` directory.
+
+To run JAFFA in a container:
+
+```sh
+REF_DIR=/path/to/references
+INPUT_DIR=/path/to/input
+
+# native command, after installing and configuring the reference directory
+JAFFA_PATH=/path/to/jaffa
+$JAFFA_PATH/tools/bin/bpipe run $JAFFA_PATH/JAFFA_direct.groovy $INPUT_DIR/*.fasta <parameters>
+
+# Docker command
+docker run                                \
+    -B $REF_DIR:/ref                      \
+    -B $INPUT_DIR                         \
+    davidsongroup/jaffa:latest            \
+    /JAFFA/JAFFA_direct.groovy            \
+    $INPUT_DIR/*.fasta                    \
+    <parameters>
+
+# Apptainer/singularity command
+apptainer run                             \
+    -B $REF_DIR:/ref                      \
+    -B $INPUT_DIR                         \
+    docker://davidsongroup/jaffa:latest   \
+    /JAFFA/JAFFA_direct.groovy            \
+    $INPUT_DIR/*.fasta                    \
+    <parameters>
+```
+
+
+> [!WARNING]  
+> Docker and Apptainer do not typically resolve symbolic links, and any bindings will silently fail. Ensure that no folder you bind is under a symbolic link. Also, ensure that your current directory is not under a symbolic link. If you aren't sure, execute `cd $(readlink -f .)`.
+
+## Native installation
+
+If you do not have access to Docker or Apptainer, or would prefer to download and install JAFFA the manual way, you can follow these steps:
 
   1. [Download](Download) the JAFFA package and untar it: `tar -zxvf JAFFA-version-X.XX.tar.gz` (replacing X.XX with the version number)
   2. [Download](Download) the JAFFA reference files and untar inside the JAFFA-version-X.XX directory: `tar -zxvf JAFFA_REFERENCE_FILES......tar.gz`
@@ -33,33 +75,74 @@ Create and change into the directory where you intend the output files of JAFFA 
 
 ## Direct ##
 JAFFA will map reads to the known reference transcriptome and extract reads which do not map. It will then search for fusions from amongst the unmapped reads.
+```sh
+# native runtime
+$JAFFA_PATH/tools/bin/bpipe run $JAFFA_PATH/JAFFA_direct.groovy $INPUT_PATH/*.fastq.gz
+
+# container runtime
+apptainer run                           \
+  -B $REF_DIR:/ref                      \
+  -B $INPUT_PATH                        \
+   docker://davidsongroup/jaffa:latest  \
+  /JAFFA/JAFFA_direct.groovy $INPUT_PATH/*.fastq.gz
 ```
-<path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFA_direct.groovy <path_to_directory with fastq files>/*fastq.gz
-```
+
 In this mode, you can also search for fusions in pre-assembled transcriptomes, but providing a fasta file as input. In this case we skip the step where we filter for unmapped sequences.
-```
-<path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFA_direct.groovy <path_to_directory with fasta file>/*.fasta
+```sh
+# native runtime
+$JAFFA_PATH/tools/bin/bpipe run $JAFFA_PATH/JAFFA_direct.groovy $INPUT_PATH/*.fasta
+
+# container runtime
+apptainer run                           \
+  -B $REF_DIR:/ref                      \
+  -B $INPUT_PATH                        \
+   docker://davidsongroup/jaffa:latest  \
+  /JAFFA/JAFFA_direct.groovy $INPUT_PATH/*.fasta
 ```
 
 ## Long (JAFFAL) ##
 For noisy long reads such as ONT or PacBio data, use JAFFAL, which is similar to the Direct pipeline in concept, but uses the accurate ONT aligner minimap2 to maximise sensitivity for fusion detection.
-```
-<path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFAL.groovy <path_to_directory with fastq files>/*fastq.gz
+```sh
+# native runtime
+$JAFFA_PATH/tools/bin/bpipe run $JAFFA_PATH/JAFFAL.groovy $INPUT_PATH/*.fastq.gz
+
+# container runtime
+apptainer run                           \
+  -B $REF_DIR:/ref                      \
+  -B $INPUT_PATH                        \
+   docker://davidsongroup/jaffa:latest  \
+  /JAFFA/JAFFAL.groovy $INPUT_PATH/*.fastq.gz
 ```
 Unzipped .fasta files may also be provided to the pipeline.
 
 
 ## Assembly ##
 JAFFA will call Velvet and Oases to assemble the reads. It will then search for fusions from amongst the assembled contigs.
-```
-<path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFA.groovy <path_to_directory with fastq files>/*.gz
+```sh
+# native runtime
+$JAFFA_PATH/tools/bin/bpipe run $JAFFA_PATH/JAFFA_assembly.groovy $INPUT_PATH/*.fastq.gz
+
+# container runtime
+apptainer run                           \
+  -B $REF_DIR:/ref                      \
+  -B $INPUT_PATH                        \
+   docker://davidsongroup/jaffa:latest  \
+  /JAFFA/JAFFA_assembly.groovy $INPUT_PATH/*.fastq.gz
 ```
 
 ## Hybrid ##
 
 This is a combination of the Direct and Assembly modes. First JAFFA will call Velvet and Oases to assemble the reads. It will then search for fusions from amongst the assembled contigs. Next it will map reads to both the known reference transcriptome and the assembled transcriptome. It will then search for fusions from amongst the unmapped reads.
 ```
-<path to JAFFA>/tools/bin/bpipe run <path to JAFFA>/JAFFA_hybrid.groovy <path_to_directory with fastq files>/*.gz
+# native runtime
+$JAFFA_PATH/tools/bin/bpipe run $JAFFA_PATH/JAFFA_hybrid.groovy $INPUT_PATH/*.fastq.gz
+
+# container runtime
+apptainer run                           \
+  -B $REF_DIR:/ref                      \
+  -B $INPUT_PATH                        \
+   docker://davidsongroup/jaffa:latest  \
+  /JAFFA/JAFFA_hybrid.groovy $INPUT_PATH/*.fastq.gz
 ```
 
 
