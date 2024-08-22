@@ -1,10 +1,12 @@
-In this wiki we describe how to install JAFFA and give some basic instructions to start running it. JAFFA is designed to be run on the bash command-line in linux. Having an understanding of bash (and R) would be useful to understand what the pipeline is doing, but isn't essential.
+In this wiki we describe how to install JAFFA and give some basic instructions to start running it. JAFFA is designed to be run on the `bash` command-line in Linux, or within a container. Having an understanding of `bash` (and R) would be useful to understand what the pipeline is doing, but isn't essential.
 
 
 # Installing
 
 ## Container installation
-JAFFA has an official Docker image at [`davidsongroup/jaffa`](https://hub.docker.com/r/davidsongroup/jaffa). The container image bundles all dependencies, so all you will need is a container platform such as Docker or Apptainer (formerly Singularity). As an added bonus, everything is prebuilt, so all you need to do is wait for a ~700MB compressed image download. This image has the same functionality as the regular version of JAFFA.
+Docker and Apptainer are container runtimes which can provide a consistent, stable, and reproducible environment to execute code in. The benefit to the user is that what you get is exactly the same as what we have, down to the exact structure of the filesystem.
+
+JAFFA has an official container image at [`davidsongroup/jaffa`](https://hub.docker.com/r/davidsongroup/jaffa). The container image bundles all dependencies, so all you will need is a container platform such as Docker or Apptainer (formerly Singularity). As an added bonus, everything is prebuilt, so all you need to do is wait for a ~700MB compressed image download. This image has the same functionality as the regular version of JAFFA.
 
 The JAFFA image does **not** bundle reference files. You will need to download the reference files and extract them into any directory, let's say `$REF_DIR`. JAFFA expects references to be found under `/ref/`, so you will need to bind this. All pipeline files (`JAFFA_direct.groovy`, `JAFFA_assembly.groovy`, `JAFFA_hybrid.groovy`, `JAFFAL.groovy`) can be found under the `/JAFFA/` directory.
 
