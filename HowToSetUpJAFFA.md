@@ -14,7 +14,7 @@ To run JAFFA in a container:
 
 ```sh
 REF_DIR=/path/to/references
-INPUT_DIR=/path/to/input
+INPUT_PATH=/path/to/input
 
 # native command, after installing and configuring the reference directory
 JAFFA_PATH=/path/to/jaffa
@@ -23,7 +23,7 @@ $JAFFA_PATH/tools/bin/bpipe run $JAFFA_PATH/JAFFA_direct.groovy $INPUT_DIR/*.fas
 # Docker command
 docker run                                \
     -B $REF_DIR:/ref                      \
-    -B $INPUT_DIR                         \
+    -B $INPUT_PATH                        \
     davidsongroup/jaffa:latest            \
     /JAFFA/JAFFA_direct.groovy            \
     $INPUT_DIR/*.fasta                    \
@@ -32,7 +32,7 @@ docker run                                \
 # Apptainer/singularity command
 apptainer run                             \
     -B $REF_DIR:/ref                      \
-    -B $INPUT_DIR                         \
+    -B $INPUT_PATH                        \
     docker://davidsongroup/jaffa:latest   \
     /JAFFA/JAFFA_direct.groovy            \
     $INPUT_DIR/*.fasta                    \
