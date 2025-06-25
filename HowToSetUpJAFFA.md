@@ -22,8 +22,8 @@ $JAFFA_PATH/tools/bin/bpipe run $JAFFA_PATH/JAFFA_direct.groovy $INPUT_DIR/*.fas
 
 # Docker command
 docker run                                \
-    -B $REF_DIR:/ref                      \
-    -B $INPUT_PATH                        \
+    -v $REF_DIR:/ref                      \
+    -v $INPUT_PATH                        \
     davidsongroup/jaffa:latest            \
     /JAFFA/JAFFA_direct.groovy            \
     $INPUT_DIR/*.fasta                    \
