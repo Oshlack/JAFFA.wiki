@@ -17,7 +17,7 @@ T2T, hg19, mm39 and mm10 are also supported, but require you to follow the instr
 
 Please see [FAQandTroubleshooting](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-generate-the-reference-files-for-a-non-supported-genome) if you would like to generate your own reference files for JAFFA (e.g. for an unsupported genome or annotations).
 
-** If you are finding the downloads above too big **, from JAFFA v2.5 onwards we provide a script within JAFFA, prepare_reference.sh, which will automatically fetches a smaller minimum set of files and generates all other required reference files for hg39, T2T or mm39. The script should be run ** after ** running install_linux64.sh, or equivalently setting up all the required software and specifying their path in tools.groovy. The script will take a few hours to be run, but only needs to be performed once.
+**If you are finding the downloads above too big**, from JAFFA v2.5 onwards we provide a script within JAFFA, prepare_reference.sh, which will automatically fetches a smaller minimum set of files and generates all other required reference files for hg39, T2T or mm39. The script should be run **after** running install_linux64.sh, or equivalently setting up all the required software and specifying their path in tools.groovy. The script will take a few hours to be run, but only needs to be performed once.
 
 # Datasets #
 
