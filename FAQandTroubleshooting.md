@@ -6,6 +6,18 @@ For long read PacBio or Nanopore use the special long read pipeline, JAFFAL:
    ```
    bpipe run <path to JAFFA>/JAFFAL.groovy <.fasta or fastq.gz files>
    ```
+## How can I run JAFFA with hs1 (T2T) or mm39 ##
+
+Working within the directory where JAFFA is installed:
+1. Download the relevant reference tarball from [Download](Download) and untar it e.g. `tar -xvf JAFFA_REFERENCE_FILES_HS1_CATLIFTOFFGENESV1.big.tar.gz`
+
+To force JAFFA to use this reference you can then either:
+  * Edit the `genome` and `annotation` fields in JAFFA\_stages.groovy, or
+  * Provide the same details during run time with the bpipe options `-p genome=<genome> -p annotation=genCode<version>`
+Here is an example for T2T
+```
+bpipe run -p genome=hs1 -p annotation=catLiftOffGenesV1 <path to JAFFA>/JAFFA_direct.groovy <fastq.gz files>
+```
 
 ## How can I run JAFFA with hg19 or mm10? ##
 Working within the directory where JAFFA is installed:
