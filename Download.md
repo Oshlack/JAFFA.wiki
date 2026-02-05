@@ -15,7 +15,7 @@ T2T, hg19, mm39 and mm10 are also supported, but require you to follow the instr
   * [JAFFA\_REFERENCE\_FILES\_MM39\_GENCODEVM38.big](https://doi.org/10.6084/m9.figshare.31259608) - Files for mouse mm39 (All JAFFA versions)
   * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://figshare.com/articles/Untitled_Item/9211226) - Files for mouse mm10 (JAFFA 2.4 and below only)
 
-Please see [FAQandTroubleshooting](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-generate-the-reference-files-for-a-non-supported-genome) if you would like to generate your own reference files for JAFFA (e.g. for an unsupported genome).
+Please see [FAQandTroubleshooting](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-generate-the-reference-files-for-a-non-supported-genome) if you would like to generate your own reference files for JAFFA (e.g. for an unsupported genome), or if you are having trouble downloading the (very large) reference files above.
 
 # Datasets #
 
@@ -28,7 +28,7 @@ Simulations from our papers:
 [MiSeqSim\_2.fastq.gz](https://drive.google.com/open?id=0B1FwZagazjpcTWdQd1VvVlRhYTg) [MiSeqSim\_truth.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpcMTRoRWdleEFOdWc)
   * ONT and PacBio (2500 fusions) - [LongReadFusionSimulation.tar.gz](https://ndownloader.figshare.com/files/27676470)
 
-# Versions prior to 1.06 that are not hosted on github#
+# Versions prior to 1.06 that are not hosted on github #
 
 [JAFFA\_1.05.tar.gz](https://drive.google.com/open?id=0B1FwZagazjpccldFNVQwb3l2MGs) - Fusion gene names are now ordered by fusion gene orientation (previously gene names were listed alphabetically)
 
