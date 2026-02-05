@@ -39,7 +39,7 @@ If you have a favourite genome that is currently not supported write us an email
 
 ## How can I generate the reference files for a non-supported genome? ##
 
-If you want to search for fusions using a genome other than hg19, hg38 or mm10 follow the instructions below. This will only work for genomes supported by UCSC and requires you to have bedtools installed. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in the root directory of JAFFA.
+If you want to search for fusions using a genome other than T2T, hg19, hg38, mm39 or mm10 follow the instructions below. This will only work for genomes supported by UCSC. We'll demonstrate using hg19 and the gencode annotation as an example. All files should be placed in the root directory of JAFFA. A script to automate these steps is provided in the package from v2.5+ (prepare_reference.sh).
 
 1. **Download the genome** from [UCSC](http://hgdownload.soe.ucsc.edu/downloads.html) if you don't already have it. JAFFA expects the UCSC version of the genome, in a single fasta file. So if you downloaded one file for each chromosome, you'll need to unzip and untar then combine all the chromosomal fasta files together. e.g. cat chr*.fa > hg19.fa. 
 
@@ -50,7 +50,7 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
 
 3. **Create a gene masked version of the genome** using the bed annotation file and bedtools.
     ```
-    bedtools maskfasta -fi hg19.fa -fo Masked_hg19.fa -bed hg19_genCode19.bed
+    <JAFF directory>/tools/bin/bedtools maskfasta -fi hg19.fa -fo Masked_hg19.fa -bed hg19_genCode19.bed
     ```
 
 4. **Fix the sequence fasta file**. Unfortunately the spaces in the sequence IDs cause some problems for JAFFA, so we need to replace these with a double underscore. We also want the fasta file formatted with each sequence on a single line. Note that the correctly formatted file has the extension .fa rather than .fasta.
@@ -60,16 +60,16 @@ If you want to search for fusions using a genome other than hg19, hg38 or mm10 f
 
 5. **Build references for bowtie2**. Index the gene sequences and masked genome files for bowtie2
     ```
-    bowtie2-build hg19_genCode19.fa hg19_genCode19
-    bowtie2-build Masked_hg19.fa Masked_hg19
+    <JAFF directory>/tools/bin/bowtie2-build hg19_genCode19.fa hg19_genCode19
+    <JAFF directory>/tools/bin/bowtie2-build Masked_hg19.fa Masked_hg19
     ```
 
 6. **Create references for blast**. Running the following command (e.g. for hg19)
 ```
-   tools/ncbi-blast-2.9.0+/bin/makeblastdb -in hg19_genCode19.fa -dbtype nucl -out hg19_genCode19_blast
+   <JAFF directory>/tools/ncbi-blast-2.9.0+/bin/makeblastdb -in hg19_genCode19.fa -dbtype nucl -out hg19_genCode19_blast
 ```
 
-7. **Add a file of known fusions**. For human the fusions found in your dataset will be compared against this list. It not really relevant for other genome, but the file is expected by JAFFA to run correctly. You could either copy the known_fusions.txt file from one of the provided reference datasets. Or create an empty file with `touch known_fusions.txt`
+7. **Optional: add a file of known fusions**. The fusions found in your dataset will be compared against inclusion and exclusion lists provided in the package, which assumes human data. If you would like to, you can replace these lists which custom ones for your species.
 
 You are now ready to go. Remember to specify the genome and annotation to JAFFA. JAFFA assumes that you have use consistent file naming like the examples above (e.g. <genome>_<annotation>.<extension> or Masked_<genome>.<extension>).
     ```
