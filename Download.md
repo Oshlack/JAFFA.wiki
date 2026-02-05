@@ -15,7 +15,9 @@ T2T, hg19, mm39 and mm10 are also supported, but require you to follow the instr
   * [JAFFA\_REFERENCE\_FILES\_MM39\_GENCODEVM38.big](https://doi.org/10.6084/m9.figshare.31259608) - Files for mouse mm39 (All JAFFA versions)
   * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://figshare.com/articles/Untitled_Item/9211226) - Files for mouse mm10 (JAFFA 2.4 and below only)
 
-Please see [FAQandTroubleshooting](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-generate-the-reference-files-for-a-non-supported-genome) if you would like to generate your own reference files for JAFFA (e.g. for an unsupported genome), or if you are having trouble downloading the (very large) reference files above.
+Please see [FAQandTroubleshooting](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-generate-the-reference-files-for-a-non-supported-genome) if you would like to generate your own reference files for JAFFA (e.g. for an unsupported genome or annotations).
+
+** If you are finding the downloads above too big **, from JAFFA v2.5 onwards we provide a script within JAFFA, prepare_reference.sh, which will automatically fetches a smaller minimum set of files and generates all other required reference files for hg39, T2T or mm39. The script should be run ** after ** running install_linux64.sh, or equivalently setting up all the required software and specifying their path in tools.groovy. The script will take a few hours to be run, but only needs to be performed once.
 
 # Datasets #
 
