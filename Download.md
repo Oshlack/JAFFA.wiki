@@ -9,9 +9,11 @@ You will also need one of these supporting reference files:
  * [JAFFA_REFERENCE_FILES_HG38_GENCODE49.big.tar.gz](https://doi.org/10.6084/m9.figshare.31247149) - Files for hg38 (JAFFA 2.5+ assumes this reference by default)
   * [JAFFA_REFERENCE_FILES_HG38_GENCODE22.V2.tar.gz](https://figshare.com/articles/online_resource/JAFFA_REFERENCE_FILES_HG38_GENCODE22_V2_tar_gz/13198538) - Files for hg38 (JAFFA 1.07-2.4 assumes this reference by default)
 
-T2T, hg19, mm10 and mm39 are also supported, but require you to follow the instructions [here](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-run-jaffa-with-hg19-or-mm10) in addition to downloading the reference below (for hg19 and mm10 only)
-  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://figshare.com/articles/JAFFA_REFERENCE_FILES_HG19_GENCODE19_tar_gz/9210467) - Files for hg19
-  * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://figshare.com/articles/Untitled_Item/9211226) - Files for mouse (mm10)
+T2T, hg19, mm39 and mm10 are also supported, but require you to follow the instructions [here](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-run-jaffa-with-hg19-or-mm10) in addition to downloading the reference below
+  * [JAFFA\_REFERENCE\_FILES\_HS1\_CATLIFTOFFGENESV1.big.tar.gz](https://doi.org/10.6084/m9.figshare.31259524) - Files for human T2T (JAFFA 2.5+ only)
+  * [JAFFA\_REFERENCE\_FILES\_HG19\_GENCODE19.tar.gz](https://figshare.com/articles/JAFFA_REFERENCE_FILES_HG19_GENCODE19_tar_gz/9210467) - Files for human hg19 (JAFFA v2.4 and below)
+  * [JAFFA\_REFERENCE\_FILES\_MM39\_GENCODEVM38.big](https://doi.org/10.6084/m9.figshare.31259608) - Files for mouse mm39 (All JAFFA versions)
+  * [JAFFA\_REFERENCE\_FILES\_MM10\_GENCODEVM4.tar.gz](https://figshare.com/articles/Untitled_Item/9211226) - Files for mouse mm10 (JAFFA 2.4 and below only)
 
 Please see [FAQandTroubleshooting](https://github.com/Oshlack/JAFFA/wiki/FAQandTroubleshooting#how-can-i-generate-the-reference-files-for-a-non-supported-genome) if you would like to generate your own reference files for JAFFA (e.g. for an unsupported genome).
 
