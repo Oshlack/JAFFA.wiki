@@ -21,6 +21,7 @@ For fusions with multiple breakpoints, the same spanning pairs will be reported 
     * `LowConfidence` - does not align to exons but has at least one spanning read and one spanning pair (paired-end data) or multiple spanning reads (single-end data)
     * `PotentialTransSplicing` - aligns to exons, has one spanning read and no spanning pairs. These are often seen in healthy samples.
   * **known** - Is the fusion reported in the Mitelman database?
+
 For JAFFA version 2.5+ **known** is replaced with the following columns:
   * **geneCounts1**/**geneCounts2** - An estimate of the number of reads aligning to the 5' and 3' partner genes respectively.
   * **known mitelman** - This replaces **known* in older version. Is the fusion reported in the Mitelman database? This is a large (tens of thousands) list of chimeras reported before and may include event unrelated to cancer.
