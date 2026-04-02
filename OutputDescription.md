@@ -20,9 +20,15 @@ For fusions with multiple breakpoints, the same spanning pairs will be reported 
     * `MediumConfidence` - aligns to exons and has at least two spanning read
     * `LowConfidence` - does not align to exons but has at least one spanning read and one spanning pair (paired-end data) or multiple spanning reads (single-end data)
     * `PotentialTransSplicing` - aligns to exons, has one spanning read and no spanning pairs. These are often seen in healthy samples.
-  * **known** - Is the fusion reported in the Mitelman databse? Fusions seen in the Mitelman database get bumped up a classification group.
+  * **known** - Is the fusion reported in the Mitelman database?
+For JAFFA version 2.5+ **known** is replaced with the following columns:
+  * **geneCounts1**/**geneCounts2** - An estimate of the number of reads aligning to the 5' and 3' partner genes respectively.
+  * **known mitelman** - This replaces **known* in older version. Is the fusion reported in the Mitelman database? This is a large (tens of thousands) list of chimeras reported before and may include event unrelated to cancer.
+  * **known cosmic** - Is the fusion reported in the Cosmic database? This is a small (hundreds) list of recurrent chimeras that associated with cancer.
+  * **cosmic tier** - List whether either partner gene is as a Cosmic Tier 1 or Tier 2 gene. "-" indicates the gene is not a Cosmis gene. The genes are listed in the same order as for the fusion name, seprated with a "::".
+  * **gtex samples** - The number of GTEX short and long-read samples where this fusion was reported by JAFFA/L. A higher number indicates the event is unlikely to be cancer related.
 
-In our validation tests, almost all true positives were classified as `HighConfidence` or `MediumConfidence`, and all false positives were classified as `LowConfidence`. Therefore we recommend focusing on the `High` and `Medium` candidates.
+In our validation tests, almost all true positives were classified as `HighConfidence`, and all false positives were classified as `LowConfidence`. Therefore we recommend focusing on the `High` candidates.
 
 
 # jaffa\_results.fasta File #
